@@ -1,5 +1,5 @@
 {
-  "dataVersion": 13,
+  "dataVersion": 14,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
   "rootsLabel": "Platformalar",
@@ -40,6 +40,18 @@
           "name": "Xafizov Xalim Salimovich",
           "position": "1-toifali mutaxassis",
           "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
           "photo": ""
         }
       ],
