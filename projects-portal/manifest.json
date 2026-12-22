@@ -1,0 +1,23 @@
+{
+  "name": "projects-portal",
+  "label": "Projects Portal",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "UZCOSMOS",
+  "description": "Animated hub: a central portal node that branches through direction hubs (space, land, eco, geo…) out to every project. Each project opens a page or URL.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "icon": "icon.svg",
+  "properties": {
+    "hasSettingPage": true,
+    "hasStyle": false
+  },
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 1600,
+    "height": 900
+  }
+}

@@ -1,0 +1,1898 @@
+{
+  "dataVersion": 13,
+  "title": "Loyihalar portali",
+  "projectsLabel": "LOYIHALAR",
+  "rootsLabel": "Platformalar",
+  "peopleLabel": "kishi",
+  "allLabel": "Barcha xodimlar",
+  "subLabel": "Ichki loyihalar",
+  "positionLabel": "Lavozim",
+  "projectLabel": "Loyiha",
+  "roleLabel": "Yoʻnalish",
+  "hubPeopleLabel": "Loyihalarda ishtirok etgan xodimlar soni",
+  "hubProjectsLabel": "Ishlab chiqilgan loyihalar soni",
+  "galleryText": "Loyihalarni koʻrish",
+  "workLabel": "Bajargan ishi",
+  "featuresLabel": "Asosiy imkoniyatlar",
+  "openText": "Loyihani ochish",
+  "backText": "Orqaga",
+  "scrollHint": "aylantiring",
+  "roots": [
+    {
+      "id": "sgm",
+      "title": "SGM",
+      "subtitle": "Space Government Monitoring",
+      "accent": "#b79cf0"
+    },
+    {
+      "id": "database",
+      "title": "Database",
+      "subtitle": "Markazlashgan maʼlumotlar bazasi",
+      "accent": "#e3c48f",
+      "people": [
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        }
+      ],
+      "direct": true,
+      "countLabel": "BAZALAR",
+      "itemsLabel": "Maʼlumotlar bazalari soni",
+      "itemsText": "maʼlumotlar bazasi"
+    },
+    {
+      "id": "minio",
+      "title": "MinIO",
+      "subtitle": "Obyektli fayl ombori",
+      "accent": "#4fd6d2",
+      "people": [
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        }
+      ],
+      "direct": true,
+      "itemsLabel": "Ishlab chiqilgan loyihalar soni",
+      "locked": true
+    }
+  ],
+  "staff": [
+    {
+      "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+      "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+      "photo": ""
+    },
+    {
+      "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+      "position": "1-toifali mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Karamanov Nurzod Xakim oʻgʻli",
+      "position": "1-toifali mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Xafizov Xalim Salimovich",
+      "position": "1-toifali mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Tangirov Xayotbek",
+      "position": "1-toifali mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+      "position": "1-toifali mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Axatov Xurshid Jamshed oʻgʻli",
+      "position": "Bosh mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Azamxoʻjayev Sanjarxoʻja",
+      "position": "1-toifali mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+      "position": "Yetakchi mutaxassis",
+      "photo": ""
+    },
+    {
+      "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+      "position": "Yetakchi mutaxassis",
+      "photo": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "air",
+      "title": "Space Air Monitoring",
+      "description": "Atmosfera havosidagi gazlar (CH₄, CO, NO₂, SO₂, HCHO, O₃) va aerozollar konsentratsiyasini sunʼiy yoʻldosh va model maʼlumotlari asosida monitoring qilish.",
+      "features": [
+        "Respublika, viloyat va davlat (Oʻzbekiston, BAA, Ummon) darajasida gazlar konsentratsiyasini koʻrish",
+        "CH₄, CO, NO₂, SO₂, HCHO, O₃ va AERAI qatlamlarini tanlangan sana boʻyicha xaritada koʻrsatish",
+        "Sentinel-5P (TROPOMI) oʻlchovlari va ADS (Copernicus CAMS) model maʼlumotlari oʻrtasida almashish",
+        "Viloyat boʻyicha gaz konsentratsiyasining yillik, oylik va kunlik dinamikasi grafigi",
+        "Shamol animatsiyasi va harorat maʼlumotlarini soatlar boʻyicha koʻrish",
+        "NASA/JPL EMIT asosida metan emissiyasi manbalarini aniqlash va jadvalda koʻrish",
+        "Ifloslanish manbalari boʻyicha maʼlumotnoma qatlamlari (issiqxonalar, gʻisht zavodlari, IES, karyerlar)",
+        "SILAM/WRF modeli asosida 7 kunlik soatbay ifloslanish va meteorologik prognoz",
+        "Tanlangan gazlar, hudud va davr boʻyicha Word hisobotni yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/air.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: hudud va gaz tanlash panellari, S5/ADS manba almashtirgichi, gaz konsentratsiyasi xaritasi va legenda, “Statistika” grafigi, shamol animatsiyasi, metan manbalari jadvali, prognoz moduli va Word hisobotni yuklab olish interfeysini ishlab chiqish; vidjetlarni api-airmonitoring va ImageServer/FeatureServer xizmatlari bilan integratsiya qilish."
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "geomark",
+      "title": "Geologiya Marksheyder",
+      "description": "Karyer va konlarda foydali qazilmalarni qazib olishni masofaviy monitoring qilish, relyef oʻzgarishi asosida qazib olingan hajmlarni hisoblash.",
+      "features": [
+        "Respublika va viloyat darajasida monitoring obyektlari soni boʻyicha statistika",
+        "Obyektlarni xaritada koʻrsatish, viloyatdan tumanga va aniq uchastkaga yaqinlashish",
+        "Obyektni nomi, litsenziya raqami yoki STIR boʻyicha qidirish",
+        "Roʻyxatlar (2535 – 2024 y., 833 – 2025 y., 637 – 2026 y.), monitoring yili va tekshiruv holati boʻyicha filtrlash",
+        "Har bir obyekt uchun DEM, ortofotoplan va DWG fayllari mavjudligini nazorat qilish",
+        "Ikki davr relyef modellarini solishtirib, qazib olingan va toʻldirilgan hajmlarni (m³) hisoblash",
+        "Litsenziya chegarasi ichida va undan tashqaridagi qazish ishlarini aniqlash",
+        "Relyef oʻzgarishini 3D vizualizatsiyada koʻrish va xulosa hujjatini yuklab olish",
+        "Obyekt boʻyicha hujjatlar va tekshiruv bosqichlari tarixini yuritish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/geomark.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sarlavha paneli, filtrlar menyusi, “Viloyatlar boʻyicha statistika” diagrammasi, obyektlar xaritasi va jadvali, “Marksheyderlik maʼlumotlari” bloki hamda obyekt kartochkasi (obyekt haqida maʼlumot, monitoring hisoblash, hujjatlar tarixi) interfeysini ishlab chiqish; vidjetlarni backend API va FeatureServer xizmatlari bilan integratsiya qilish."
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "agro",
+      "title": "Space Agro Monitoring",
+      "description": "Qishloq xoʻjaligi dalalarini kosmik monitoring qilish: ekin turlari, maydonlar, vegetatsiya indekslari va oʻsimlik holati.",
+      "features": [
+        "Viloyat va tuman darajasida koʻrsatkichlarni koʻrish",
+        "Dalalarni xaritada koʻrsatish va holat toifasi boʻyicha filtrlash",
+        "STIR yoki fermer xoʻjaligi nomi boʻyicha qidirish va dala atributlarini koʻrish",
+        "Har bir dala uchun mavjud sunʼiy yoʻldosh kuzatuv sanalarini aniqlash",
+        "NDVI, SAVI, RVI, CI, EVI va NDWI indekslari dinamikasi",
+        "Ekinlar, maydonlar va oʻsimlik holati statuslari boʻyicha jamlama tahlil",
+        "Viloyat va tumandan aniq dalalar va fermerlargacha tushuvchi Excel hisobot"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/agro.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sarlavha paneli, maʼmuriy hududlar roʻyxati, dalalar xaritasi va yer qatlamlari, koʻrsatkich kartochkalari, “Ekin turlari” diagrammasi, indekslar grafigi, oʻsimlik holati paneli, rasmlarni solishtirish oynasi va Excel hisobot interfeysini ishlab chiqish; vidjetlarni jamlama jadvallar bilan integratsiya qilish."
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "siltation",
+      "title": "Space Siltation Monitoring",
+      "description": "Suv omborlarining loyqalanishi, suv sathi va hajmi dinamikasini monitoring qilish.",
+      "features": [
+        "Respublika boʻyicha 51 ta suv omborining loyihaviy hajmi, amaldagi suv hajmi va loyqalangan qismi",
+        "Suv omborlarini viloyatlar boʻyicha guruhlash, nomi boʻyicha qidirish, yil boʻyicha filtrlash (2023–2026)",
+        "Har bir suv omborini xaritada chegaralari bilan koʻrsatish",
+        "Loyiha hajmi (NPU), batimetrik hajm va loyqa hajmi (m³ va %)",
+        "Suv sathi, suv hajmi va suv sensori koʻrsatkichlarining vaqt dinamikasi grafigi",
+        "Grafikdagi har bir sana uchun kosmik surat va hisoblangan suv yuzasi",
+        "Sathga nisbatan hajm va maydon oʻzgarishi grafigi hamda jadvali",
+        "3D model, profil, solishtirma va izoliniya koʻrinishlari",
+        "Suv ombori pasporti va tasdiqlangan hujjatlarni koʻrish va yuklab olish",
+        "Tanlangan hududlar va suv omborlari boʻyicha Excel eksport"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/siltation.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sarlavha paneli, yil filtri, loyihaviy hajm diagrammasi, hududlar roʻyxati, suv omborlari galereyasi, suv ombori xaritasi, “Suv sathi rejimi monitoringi” grafigi, asboblar paneli va Excel eksport interfeysini ishlab chiqish; vidjetlarni portal qatlamlari va api-dam3d xizmati bilan integratsiya qilish."
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "eco",
+      "title": "Space Eco Monitoring",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari asosida Oʻzbekiston hududida ekologik qonunbuzilishlarni aniqlash va nazorat qilish: chiqindixonalar, daryo muhofaza hududlari, muhofaza etiladigan tabiiy hududlar, oʻrmon qoplami va dala yongʻinlari. Platforma 13 ta hududni, 5 ta modulni va 448 978 km² maydonni qamrab oladi.",
+      "features": [
+        "Viloyatlar kesimida aniqlangan obyektlar soni va maydoni",
+        "Obyektlarni xaritada koʻrsatish va turli yillardagi Maxar tasvirlari bilan solishtirish",
+        "Obyektlarni toifa va yer toifasi boʻyicha tasniflash",
+        "Har bir obyekt boʻyicha idoralararo tekshiruv holati (UZCOSMOS → Ekologiya → Prokuratura)",
+        "Tahliliy jadval va Excel hisobotlarini shakllantirish",
+        "Yangi aniqlangan obyektlar haqida xabarnomalar"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/eco.jpg",
+      "people": [],
+      "group": "main"
+    },
+    {
+      "id": "eco-waste",
+      "title": "Chiqindixonalar monitoringi",
+      "description": "Chiqindi saqlash joylarida belgilangan hududdan tashqariga chiqish holatlari va yangi paydo boʻlgan noqonuniy chiqindi zonalarini aniqlash.",
+      "features": [
+        "Aholi yashash joylarida ehtimoli yuqori boʻlgan noqonuniy chiqindi poligonlari",
+        "Sanoat zonalarida ehtimoli yuqori boʻlgan noqonuniy chiqindi poligonlari",
+        "Daryo muhofaza hududidagi noqonuniy poligonlar",
+        "Qonuniy chiqindi poligonlari chegarasidan tashqariga chiqish holatlari",
+        "“Tahliliy jadval”: viloyatlar kesimida holatlar soni va maydoni (ga)",
+        "Excel hisobotlar: “Tumanlar boʻyicha” va “Umumiy jadval”"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "eco",
+      "image": "shots/eco-waste.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: modul sahifasi interfeysini (hudud kesimida statistika, xarita, KPI kartochkalari, obyektlar jadvali, toifa va statuslar boʻyicha statistika) ishlab chiqish va ecology_database xizmati bilan integratsiya qilish."
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "eco-river",
+      "title": "Daryo muhofaza hududi",
+      "description": "Daryo oʻzanlari, sohil boʻyi va suvni muhofaza qilish zonalarida noruda materiallarini noqonuniy qazib olish holatlarini aniqlash.",
+      "features": [
+        "Daryo oʻzanlari, sohil boʻyi mintaqalari va suvni muhofaza qilish zonalarida noqonuniy qazib olishni aniqlash",
+        "Loyihadan chetga chiqish holatlarini aniqlash",
+        "Umumiy interfeys: hudud kesimida statistika, xarita, KPI kartochkalari, obyektlar jadvali",
+        "Idoralararo tekshiruv: UZCOSMOS → Ekologiya → Prokuratura"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "eco",
+      "image": "shots/eco-river.jpg",
+      "people": [
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "eco-protected",
+      "title": "Muhofaza hududlari",
+      "description": "Muhofaza etiladigan tabiiy hududlarda yer uchastkalarining oʻzboshimchalik bilan egallab olinishi va noqonuniy qurilish holatlarini aniqlash.",
+      "features": [
+        "Muhofaza etiladigan tabiiy hududlarda yerlarning oʻzboshimchalik bilan egallab olinishini aniqlash",
+        "Noqonuniy qurilish holatlarini aniqlash",
+        "Umumiy interfeys: hudud kesimida statistika, xarita, KPI kartochkalari, obyektlar jadvali",
+        "Idoralararo tekshiruv: UZCOSMOS → Ekologiya → Prokuratura"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "eco",
+      "people": [
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        }
+      ],
+      "image": "shots/eco-protected.jpg"
+    },
+    {
+      "id": "fieldfire",
+      "title": "Space FieldFire Monitoring",
+      "description": "Dala va boshqa ochiq hududlardagi yongʻin oʻchoqlari va kuygan maydonlarni sunʼiy yoʻldosh maʼlumotlari asosida aniqlash.",
+      "features": [
+        "Yongʻin holatlarini yil va toifa boʻyicha filtrlash",
+        "Viloyatlar kesimida yongʻinlar soni va maydoni (ga)",
+        "Oylar boʻyicha dinamika grafigi",
+        "Aniqlangan obyektlar soni va maydoni KPI koʻrinishida",
+        "Har bir holat boʻyicha jadval: ID, hudud, sana, maydon, holat",
+        "Xabarnomalar va maʼlumotlarni yuklab olish",
+        "Xaritada masofa oʻlchash, asosiy xaritalar, qatlamlar va legenda"
+      ],
+      "roots": [
+        "sgm",
+        "minio"
+      ],
+      "image": "shots/fieldfire.jpg",
+      "people": [
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "parent": "eco"
+    },
+    {
+      "id": "water",
+      "title": "Space Water Monitoring",
+      "description": "Ekin maydonlarida suv isteʼmoli, hosildorlik va suvdan foydalanish samaradorligini masofadan zondlash asosida baholash.",
+      "features": [
+        "Viloyat va yil boʻyicha ekin maydonlari soni va maydoni",
+        "Ekin turlari boʻyicha oʻrtacha suv isteʼmoli (ming m³/ga)",
+        "Oylar boʻyicha suv isteʼmoli grafigi",
+        "Suv manbalari (magistral kanallar, daryolar, soylar, kollektorlar) va kanallar boʻyicha suv hajmi",
+        "Hosildorlik va suv samaradorligini ekin turi boʻyicha baholash",
+        "Fermerni STIR boʻyicha qidirish va dalaning atribut maʼlumotlari",
+        "Xaritada suv samaradorligini rangli vizualizatsiya qilish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/water.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sarlavha paneli, xarita, ekinlar lentasi, KPI kartochkalari, “Suv isteʼmoli grafigi”, “Suv manbai”, “Kanallar” va XY grafik interfeysini ishlab chiqish; vidjetni jamlama maʼlumotlar bilan integratsiya qilish."
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "uzspaceview",
+      "title": "UzSpace View Monitoring",
+      "description": "Yuqori aniqlikdagi kosmik suratlar katalogini koʻrish, tahlil qilish va yuklab olish.",
+      "features": [
+        "Hudud, manzil yoki koordinata boʻyicha qidirish (EPSG koʻrsatilgan X/Y va MGRS)",
+        "Hududlarni chizish (toʻrtburchak, doira, poligon) yoki fayldan yuklash (KML, KMZ, SHP/ZIP, GeoJSON)",
+        "Yil (2022–2026) va filtrlar boʻyicha tasvirlar katalogi: sana, bulut qoplami, sunʼiy yoʻldosh, aniqlik",
+        "Optik, radiolokatsion tasvirlar va relyefning raqamli modellari (DSM/DTM) bilan ishlash",
+        "Tasvirni sozlash: yorqinlik, kontrast, gamma, kanallar kombinatsiyasi, shaffoflik",
+        "Spektral indekslar: NDVI, NDWI, EVI, VARI, SI",
+        "Ikki rastrni ajratgich (swipe) yordamida solishtirish",
+        "Relyef tahlili: balandlik, qiyalik, yonbagʻir yoʻnalishi, soyali relyef, balandlik profili",
+        "Masofa va maydonni oʻlchash",
+        "Rastrlarni hudud chegarasi boʻyicha kesib, georeferenslangan holda yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/uzspaceview.jpg",
+      "people": [
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sarlavha paneli, “Hududlar” va “Tasvirlar” panellari, filtrlar, chizish va xarita asboblari, rastr tahlili, rastrlarni taqqoslash, relyef va balandlik paneli hamda rastrlarni yuklab olish oynasi interfeysini ishlab chiqish; vidjetlarni ImageServer mozaika xizmatlari bilan integratsiya qilish."
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "single",
+      "title": "Yagona portal",
+      "description": "Barcha monitoring yoʻnalishlari boʻyicha asosiy koʻrsatkichlarni bitta ekranda jamlovchi rahbariyat uchun yigʻma dashboard.",
+      "features": [
+        "Respublikaning interaktiv 3D xaritasi orqali viloyatni tanlash",
+        "Yil boʻyicha koʻrsatkichlarni koʻrish (2022–2026)",
+        "Har bir yoʻnalish boʻyicha alohida kartochka: Agro, Geo, Siltation, Land, Eco, Water, Forest",
+        "Viloyat tanlanganda barcha kartochkalar shu hudud boʻyicha qayta hisoblanadi",
+        "Kartochkani kattalashtirib batafsil koʻrish va tegishli subplatformaga oʻtish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/single.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sgm-sp vidjeti – interaktiv 3D xarita, yil tanlash va monitoring yoʻnalishlari boʻyicha kartochkalarni (Agro, Geo, Siltation, Land, Eco, Water, Forest) ishlab chiqish; kartochkalarni subplatformalar xizmatlari bilan bogʻlash va viloyat tanlanganda qayta hisoblashni amalga oshirish."
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "agrobank",
+      "title": "Agrobank loyihasi",
+      "description": "“Agrobank” mijozlari boʻlgan yerdan foydalanuvchilarning ekin maydonlari va ekin holatini kosmik monitoring qilish.",
+      "features": [
+        "Ekin turi (paxta, bugʻdoy) va yil boʻyicha tanlash",
+        "Ikki maʼlumot manbasini almashtirish va solishtirish: “Ekin” (SMC) va CropAgro",
+        "Viloyatlar kesimida ekin maydoni (ga, %) va yerdan foydalanuvchilar soni",
+        "Yerdan foydalanuvchini STIR (INN) yoki nomi boʻyicha qidirish",
+        "Ekin holatini toifalar boʻyicha baholash: aʼlo, yaxshi, oʻrtacha, yomon",
+        "Kontur boʻyicha sunʼiy yoʻldosh suratlari va vegetatsiya indekslari dinamikasi",
+        "Excel hisobot va video yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/agrobank.jpg",
+      "people": [
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: sarlavha paneli, respublika xaritasi, “Umumiy maʼlumotlar”, KPI kartochkalari, “Hududlar kesimida statistika”, “Ekin holati”, “Kontur boʻyicha suratlar” va “Indekslar dinamikasi” bloklarini ishlab chiqish; Ekin (SMC) va CropAgro manbalarini ulash, Excel va video yuklab olish funksiyalarini amalga oshirish."
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "cleanair",
+      "title": "Toza havo loyihasi",
+      "description": "Shahar hududlarida yashillik va daraxt qoplami, kislorod ishlab chiqarish va issiqlik orollarini baholash.",
+      "features": [
+        "Hudud maydoni va yashillik qoplami (ga va %)",
+        "Tumanlar kesimida yashillik va daraxt qoplami",
+        "Daraxtlarning yillik kislorod emissiyasi (t/yil)",
+        "Issiqlik darajasi: yer yuzasi harorati 40 °C dan yuqori boʻlgan maydonlar",
+        "Davlat, viloyat va tuman boʻyicha filtrlash",
+        "Maʼlumotlarni yuklab olish",
+        "Hozirgi bosqichda Toshkent shahri (2024) boʻyicha maʼlumotlar mavjud"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/cleanair.jpg",
+      "people": [
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tangirov Xayotbek",
+          "position": "1-toifali mutaxassis",
+          "role": "Mobil ilova + Backend",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "unemployment",
+      "title": "Buxoro ishsizlik monitoringi",
+      "description": "Buxoro viloyatida roʻyxatdagi ishsiz fuqarolarni bandlik choralari bilan qamrab olish va natijalarini nazorat qilish.",
+      "features": [
+        "Asosiy koʻrsatkichlar: mahallalar soni, loyihalar, yangi ish oʻrinlari, jami ishsiz fuqarolar, ishga kirganlar",
+        "Bandlik choralari turlari boʻyicha taqsimot: tadbirkorlik, kredit, subsidiya, kasbga oʻqitish",
+        "Tumanlar kesimida ishga joylashganlar va ishsizlar nisbati",
+        "Hisobotdagi natijalarni axborot manbalari asosida tasdiqlash va tafovutni aniqlash",
+        "Hokim yordamchilarining hisobot topshirish intizomini kuzatish",
+        "Fuqarolarni xaritada koʻrsatish va ijtimoiy-demografik belgilar boʻyicha filtrlash",
+        "Excel hisobotlar va maʼlumot fayllarini yuklash"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/unemployment.jpg",
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend qismi: “Statistika” (qamrab olish va tasdiqlash holati), “Jadval”, “Xarita” va “Monitoring” boʻlimlari hamda sarlavha paneli interfeysini ishlab chiqish; Excel fayllarni yuklash va hisobotlarni yuklab olish funksiyalarini amalga oshirish."
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "geo",
+      "title": "Space Geo Monitoring",
+      "description": "Yer qaʼridan oʻzboshimchalik bilan foydalanish va foydali qazilmalarni ruxsatnomasiz qazib olish holatlarini aniqlash.",
+      "features": [
+        "Viloyatlar kesimida aniqlangan holatlar soni",
+        "Holatlarni xaritada koʻrsatish va turli yillardagi tasvirlar bilan solishtirish",
+        "Holatlarni GID boʻyicha qidirish",
+        "Toifa va yer toifasi boʻyicha tasniflash",
+        "Tekshiruv holatini kuzatish",
+        "Tahliliy jadval, xabarnomalar va hisobotlarni yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/geo.jpg",
+      "people": [
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Tangirov Xayotbek",
+          "position": "1-toifali mutaxassis",
+          "role": "Mobil ilova + Backend",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "land",
+      "title": "Space Land Monitoring",
+      "description": "Yer uchastkalarining oʻzboshimchalik bilan egallab olinishi va ruxsatsiz qurilish holatlarini aniqlash.",
+      "features": [
+        "Viloyatlar kesimida aniqlangan obyektlar soni",
+        "Obyektlarni xaritada koʻrsatish va turli yillardagi tasvirlar bilan solishtirish",
+        "Obyektni ID boʻyicha qidirish",
+        "Yer toifalari boʻyicha tasniflash",
+        "Qurilish yili boʻyicha taqsimot",
+        "UZCOSMOS va Kadastr idoralari boʻyicha tekshiruv holatini kuzatish",
+        "Xabarnomalar va hisobotlarni yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/land.jpg",
+      "people": [
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "drought",
+      "title": "Drought",
+      "description": "Sunʼiy yoʻldosh va iqlim maʼlumotlari asosida tumanlar kesimida qurgʻoqchilik holatini baholash (hozirgi bosqichda Jizzax viloyati).",
+      "features": [
+        "Tumanlar boʻyicha qurgʻoqchilikning kompleks bahosi (CDI) va indeks qiymatlari xaritasi",
+        "Vaqt nuqtasi boʻyicha koʻrish va animatsiya, ikki davrni (A va B) taqqoslash",
+        "“Tumanlar holati” roʻyxati va xavf ostidagi tumanlar soni",
+        "Iqlimiy tahlil: harorat, yogʻingarchilik, SPI-3, tuproq namligi, shamol, radiatsiya",
+        "Tanlangan tuman yoki hudud boʻyicha hisobot yuklab olish",
+        "Metodologiya boʻlimi: maʼlumot manbalari, formulalar va tasniflash qoidalari"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/drought.jpg",
+      "people": [
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "hokimiyat",
+      "title": "Hokimiyat",
+      "description": "Viloyat va tuman hokimliklari uchun kosmik monitoring natijalarini (ekinlar, STT, baliq hovuzlari, bogʻlar, issiqxonalar va boshqalar) bitta panelda jamlash.",
+      "features": [
+        "Ekinlar: ekinlar, ularning holati va hosildorlik",
+        "STT: suv tejovchi texnologiyalar, maydonlar va sugʻorish turlari",
+        "Baliq hovuzlari: baliqchilik xoʻjaliklari, suv holati va hovuzlar maydoni",
+        "Bogʻlar: maydon, yer toifalari va daraxtlar holati",
+        "Investitsiya: uchastkalar, tashkilotlar va maydonlar",
+        "Issiqxonalar: maydon, tahlil natijalari va yer toifalari",
+        "Avtoyoʻl va suv muhofaza zonalaridagi oʻzboshimchalik bilan qurilgan obyektlar",
+        "Hozirgi holatda Sirdaryo va Fargʻona viloyatlari"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/hokimiyat.jpg",
+      "people": [
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "forest",
+      "title": "Space Forest Monitoring",
+      "description": "Daraxt qoplami va oʻrmon fondi yerlarini kuzatish, daraxt kesish va ehtimoli yuqori noqonuniy holatlarni aniqlash.",
+      "features": [
+        "Respublika va 14 hudud kesimida daraxt qoplami maydoni (ga) va ulushi (%)",
+        "Oʻrmon fondi yerlari chegaralari va oʻrmon qoplami turlarini xaritada koʻrsatish",
+        "Daraxt kesilishi holatlarini aniqlash, soni va maydonini hisobga olish",
+        "Ehtimoli yuqori noqonuniy holatlarni alohida qatlamda ajratish",
+        "“Yashil makon” qatlamida aholi punktlaridagi yashil hududlar",
+        "Bogʻlar maydonini hududlar kesimida hisoblash",
+        "Natijalarni yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/forest.jpg",
+      "people": [
+        {
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "main"
+    },
+    {
+      "id": "forest-cover",
+      "title": "Daraxt qoplami",
+      "description": "Sunʼiy yoʻldosh tasvirlaridan ajratilgan daraxt qoplami konturlari; respublika va 14 hudud kesimida maydoni (ga) va hudud maydonidagi ulushi (%).",
+      "features": [
+        "Daraxt qoplami ulushi = daraxt qoplami maydoni ÷ hudud maydoni × 100 %",
+        "Konturlarni yashirib, sunʼiy yoʻldosh asosiy xaritasi bilan solishtirish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "forest",
+      "people": [],
+      "image": "shots/forest-cover.jpg"
+    },
+    {
+      "id": "forest-fund",
+      "title": "Oʻrmon fondi yerlari",
+      "description": "Oʻrmon fondi yerlari chegaralarini xaritada koʻrsatish.",
+      "features": [],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "forest",
+      "people": [],
+      "image": "shots/forest-fund.jpg"
+    },
+    {
+      "id": "forest-types",
+      "title": "Oʻrmon qoplamlari",
+      "description": "Oʻrmon qoplami turlari: oʻrmon qoplami tasnifi xarita va legendada.",
+      "features": [],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "forest",
+      "people": [],
+      "image": "shots/forest-types.jpg"
+    },
+    {
+      "id": "forest-illegal",
+      "title": "Ehtimoli yuqori noqonuniy holatlar",
+      "description": "Noqonuniy kesilish ehtimoli yuqori obyektlar alohida qatlam va toifada ajratiladi.",
+      "features": [],
+      "roots": [
+        "sgm"
+      ],
+      "parent": "forest",
+      "people": [],
+      "image": "shots/forest-illegal.jpg"
+    },
+    {
+      "id": "treecut",
+      "title": "Space TreeCut Monitoring",
+      "description": "Avvalgi va keyingi kosmik suratlarni solishtirish orqali daraxt va butalar kesilishini aniqlash va tekshiruvini yuritish.",
+      "features": [
+        "Har bir holat uchun “Avvalgi holat” va “Keyingi holat” suratlarini yonma-yon koʻrsatish",
+        "Davlat, viloyat, tuman, yil, oy, kun va status boʻyicha filtrlash",
+        "Holatlar soni, umumiy maydoni (m²) va kunlik hisobot KPIʼlari",
+        "“Ehtimoliy daraxt kesilgan hududlar jadvali” va ikki tomonlama tekshiruv (UZCOSMOS / Ekologiya)",
+        "“Inspektorlar reytingi” bloki",
+        "Soʻnggi 5 kun boʻyicha xabarnomalar",
+        "“Birlik jadval” va “Yigʻma jadval” hisobotlarini Word formatida yuklab olish"
+      ],
+      "roots": [
+        "sgm",
+        "minio"
+      ],
+      "image": "shots/treecut.jpg",
+      "people": [
+        {
+          "name": "Tangirov Xayotbek",
+          "position": "1-toifali mutaxassis",
+          "role": "Mobil ilova + Backend",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "parent": "forest"
+    },
+    {
+      "id": "murojaat",
+      "title": "Murojaat",
+      "description": "Davlat organlaridan (prokuratura, sud va boshqalar) kelgan kosmik surat soʻrovlarini roʻyxatga olish va bajarilishini nazorat qilish.",
+      "features": [
+        "Murojaatni raqami boʻyicha izlash",
+        "Viloyatlar kesimida murojaatlar statistikasi",
+        "Murojaatlar reyestri: murojaatchi, tuman, raqamlar va sanalar, javob maʼlumotlari, suratlar soni, maydon",
+        "Xaritada murojaat hududlarini koʻrsatish",
+        "“Poligon chizish” vositasi bilan soʻralgan hududni belgilash",
+        "Reyestrni yil, chorak va oy boʻyicha filtrlash va yuklab olish"
+      ],
+      "roots": [
+        "sgm",
+        "minio"
+      ],
+      "image": "shots/murojaat.jpg",
+      "people": [
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "landslide",
+      "title": "Space LandSlide Monitoring",
+      "description": "Koʻchki xavfi bor hududlarda yer yuzasi siljishini radar interferometriyasi (InSAR) asosida millimetr aniqlikda kuzatish.",
+      "features": [
+        "Monitoring obyektlari: Oqrabot, Qamchiq, Taxtaqoracha",
+        "Toʻrt yoʻnalish: koʻtariluvchi, tushuvchi, vertikal va gorizontal (sharq–gʻarb) siljishlar",
+        "Nuqtalar yoki uzluksiz sirt koʻrinishida vizualizatsiya",
+        "Siljish shkalasi: gʻarb / barqaror / sharq, −38…+38 mm",
+        "Nuqta tanlanganda butun davr boʻyicha siljish grafigi (vaqt qatori)",
+        "KPIʼlar: maksimal koʻtarilish, maksimal choʻkish, oʻrtacha tezlik (mm/yil), nuqtalar soni"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/landslide.jpg",
+      "people": [
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "salinization",
+      "title": "Salinization",
+      "description": "Orolboʻyi hududlarida oʻsimlik qoplami, tuproq shoʻrlanishi va yer degradatsiyasini oylik kosmik monitoring qilish.",
+      "features": [
+        "4 monitoring hududi (Moʻynoq, Qorakoʻl, Olot, Amudaryo) boʻyicha umumiy maydon va statistika",
+        "“Hududlar”, “Koʻllar”, “Muhofaza hududlari” yorliqlari",
+        "NDVI > 0,3 boʻyicha oʻsimlik qoplamining oylik dinamikasi (ga)",
+        "Indeks qatlamlari: oʻsimlik qoplami, shoʻrlanish indeksi (SI), tuproq sinflari, yerlar degradatsiyasi (BSI_NDVI)",
+        "Oylar slayderi va avtomatik ijro (animatsiya)",
+        "Qatlam shaffofligini sozlash"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/salinization.jpg",
+      "people": [
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "seismo",
+      "title": "Seismo Quake",
+      "description": "Oʻzbekiston va tutash hududlarda qayd etilgan zilzilalarni xaritada koʻrsatish va tahlil qilish; MSK-64 boʻyicha seysmik rayonlashtirish qatlamlari.",
+      "features": [
+        "Soʻnggi qayd etilgan 5 ta zilzila jadvali: sana, vaqt, chuqurlik, magnituda, episentr",
+        "Tanlangan yilda sodir boʻlgan barcha zilzilalarni xaritada koʻrsatish",
+        "MSK-64 shkalasi boʻyicha 5–9 ballik seysmik rayonlashtirish xaritasi",
+        "Seysmogen zonalar xaritasi va magnitometr stansiyalarining joylashuvi",
+        "Yillar boʻyicha zilzilalar soni diagrammasi (2018–2026)",
+        "Tanlangan yil ichida oylar boʻyicha magnituda grafigi",
+        "Sana, magnituda, chuqurlik boʻyicha filtrlash va Excel formatida yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/seismo.jpg",
+      "people": [
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "users",
+      "title": "Monitoring Users",
+      "description": "SGM platformasi portallaridan foydalanishni (sessiyalar, foydalanuvchilar, faollik) kuzatish uchun administratorlar analitikasi.",
+      "features": [
+        "Asosiy koʻrsatkichlar: jami va faol foydalanuvchilar, sessiyalar, sahifa koʻrishlari, davomiylik, noyob IP manzillar",
+        "Sessiyalar dinamikasi grafigi va portallar boʻyicha taqsimoti",
+        "Hududlar kesimida foydalanuvchilar faolligi xaritasi",
+        "Hafta kunlari va soatlar kesimidagi faollik (issiqlik xaritasi)",
+        "Faollik boʻyicha top foydalanuvchilar",
+        "Brauzerlar va qurilmalar boʻyicha taqsimot",
+        "Sana va foydalanuvchi guruhlari boʻyicha filtr, hisobotlarni Excelʼga yuklab olish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "people": [
+        {
+          "name": "Tangirov Xayotbek",
+          "position": "1-toifali mutaxassis",
+          "role": "Mobil ilova + Backend",
+          "photo": ""
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        }
+      ],
+      "group": "users",
+      "image": "shots/users.jpg"
+    },
+    {
+      "id": "gps",
+      "title": "GPS agriculture",
+      "description": "Paxta terish kombaynlaridagi GPS-trekerlar maʼlumotlari asosida paxta yigʻimi jarayonini real vaqtda kuzatish.",
+      "features": [
+        "“Jonli maʼlumotlar”: bugun va mavsumda ishlangan maydon, toʻliq ishlangan va ishlanayotgan dalalar",
+        "Kombaynlar holati: Terim, Yoʻlda, Turibdi, Aloqa yoʻq, Maʼlumot kelmagan",
+        "Kombaynlar roʻyxati: ishlangan maydon (ga), dalalar soni, yurgan yoʻli (km), oxirgi signal vaqti",
+        "Maʼlumot manbai (UZGPS / SmartTrack) va viloyat boʻyicha filtrlash",
+        "Xaritada dalalarning ishlanganlik darajasi (0–100 %)",
+        "Kombayn izi, toʻxtash joylari va ehtimoliy paxta tushirish joylari",
+        "Hisobotlar: davr boʻyicha tahlil, grafiklar, Excel/CSV/Word eksport"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/gps.jpg",
+      "people": [
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "pasture",
+      "title": "Pasture",
+      "description": "Yaylov yerlari maydoni, yashillik qoplami va biomassani Sentinel tasvirlari asosida tuman va MFY kesimida baholash (pilot hudud – Navoiy viloyati).",
+      "features": [
+        "Tumanlar kesimida yaylov yerlari maydonini hisoblash",
+        "Sentinel NDVI asosida yaylov yashillik darajasi xaritasi (past / oʻrta / yuqori)",
+        "Oylar kesimida yashillik bilan qoplangan maydon tendensiyasi",
+        "Yaylov biomassasini geksagonlar koʻrinishida baholash (t va t/ga)",
+        "Tumanlar kesimida yaylov maydoni, yashillik maydoni va biomassa diagrammalari",
+        "Yil va oy tanlash, vaqt chizigʻini avtomatik ijro etish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "people": [
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other",
+      "image": "shots/pasture.jpg"
+    },
+    {
+      "id": "3d",
+      "title": "3D",
+      "description": "Shahar hududlari va alohida obyektlarning fotogrammetrik uch oʻlchamli (3D mesh) modellarini koʻrish.",
+      "features": [
+        "3D sahnada binolar, yoʻllar va daraxtlarni real teksturalar bilan koʻrsatish",
+        "Sahnani aylantirish, egish va yaqinlashtirish",
+        "Tayyor koʻrinishlar orqali obyektlarga tez oʻtish: IT Park, Urganch, Olmazor, Samarqand, 275-maktab",
+        "Asosiy xaritani almashtirish"
+      ],
+      "roots": [
+        "sgm"
+      ],
+      "image": "shots/3d.jpg",
+      "people": [
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        }
+      ],
+      "group": "other"
+    },
+    {
+      "id": "db-agrigis",
+      "kind": "database",
+      "title": "agrigis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (agrigis, sde). Qishloq xoʻjaligi monitoringi: viloyatlar boʻyicha yillik ekin maydonlari, haydalgan, foydalanilmayotgan va zaxira yerlar, vegetatsiya indekslari hamda hokimiyat agro monitoringi.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:agri_all_republic_lands",
+        "p:agri_andijan_2024",
+        "p:agri_andijan_2025",
+        "p:agri_andijan_2026",
+        "p:agri_bukhara_2025",
+        "p:agri_bukhara_2026",
+        "t:agri_chart_job_log",
+        "p:agri_crop",
+        "p:agri_ferghana_2024",
+        "p:agri_ferghana_2025",
+        "p:agri_ferghana_2026",
+        "t:agri_field_status_year",
+        "n:agri_fieldworks_PF130",
+        "t:agri_fieldworks_PF130__ATTACH",
+        "r:agri_fieldworks_PF130__ATTACHREL",
+        "t:agri_index_daily_summary",
+        "p:agri_jizzakh_2024",
+        "p:agri_jizzakh_2025",
+        "p:agri_jizzakh_2026",
+        "p:agri_kashkadarya_2024",
+        "p:agri_kashkadarya_2025",
+        "p:agri_kashkadarya_2026",
+        "p:agri_kharezm_2025",
+        "p:agri_kharezm_2026",
+        "p:agri_namangan_2024",
+        "p:agri_namangan_2025",
+        "p:agri_namangan_2026",
+        "p:agri_navoi_2025",
+        "p:agri_navoi_2026",
+        "p:agri_ploughed_land",
+        "t:agri_processed_daily",
+        "p:agri_QQR_2025",
+        "p:agri_QQR_2026",
+        "p:agri_reserve_land",
+        "p:agri_samarkhand_2024",
+        "p:agri_samarkhand_2025",
+        "p:agri_samarkhand_2026",
+        "p:agri_sirdarya_2025",
+        "p:agri_sirdarya_2026",
+        "t:agri_status_counts_year",
+        "t:agri_status_counts_year_backup_20261202",
+        "p:agri_sukhandarya_2025",
+        "p:agri_surkhandarya_2024",
+        "p:agri_surkhandarya_2026",
+        "t:Agri_table_data",
+        "p:agri_tashkent_2024",
+        "p:agri_tashkent_2025",
+        "p:agri_tashkent_2026",
+        "t:agri_td_summary",
+        "p:agri_unused_land",
+        "t:agri_vegetation_indices",
+        "t:agri_vegetation_indices_test",
+        "t:agri_vi_daily_base",
+        "t:agri_vi_daily_district",
+        "t:agri_vi_daily_region",
+        "t:agri_vi_daily_republic",
+        "p:hokimyat_agro_monitoring",
+        "o:hokimyat_agro_monitoring_backup_20261124",
+        "p:hokimyat_ozlashtirilgan_yerlar",
+        "p:hokimyat_zaxira",
+        "t:mv_agri_all_republic_lands_region",
+        "t:mv_agri_crop_year_region_crop",
+        "t:mv_agri_reserve_land_year_region",
+        "t:mv_agri_unused_land_year_region"
+      ]
+    },
+    {
+      "id": "db-agrobank",
+      "kind": "database",
+      "title": "agrobank",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (agrobank, sde). Agrobank loyihasi: paxta, bugʻdoy va boshqa ekin maydonlari, mijozlar va kreditlar jadvallari, vegetatsiya va qamrov keshlari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:agrobank_test.agrobank_test",
+        "t:agrobank_cache_cropagro",
+        "t:agrobank_cache_index_stats",
+        "t:agrobank_cache_low_coverage",
+        "p:agrobank_cotton",
+        "t:agrobank_covclean_progress",
+        "t:agrobank_coverage_cropagro",
+        "p:agrobank_cropagro",
+        "t:agrobank_cropagro_table",
+        "t:agrobank_table_charts",
+        "t:agrobank_table_client",
+        "t:agrobank_table_cotton",
+        "t:agrobank_table_credit",
+        "t:agrobank_table_vegetation",
+        "t:agrobank_table_wheat",
+        "p:agrobank_uzcad",
+        "p:agrobank_wheat",
+        "t:allstats_table"
+      ]
+    },
+    {
+      "id": "db-agrogis",
+      "kind": "database",
+      "title": "agrogis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (agrogis, sde). Agro monitoring: viloyatlar boʻyicha yillik dala qatlamlari, fermerlar maʼlumotlari, tuman, viloyat va INN kesimidagi vegetatsiya indekslari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:agro_andijan_2024",
+        "p:agro_andijan_2025",
+        "p:agro_andijan_2026",
+        "p:agro_bukhara_2025",
+        "p:agro_bukhara_2026",
+        "p:agro_farmers_info",
+        "o:agro_farmers_info_backup",
+        "p:agro_ferghana_2024",
+        "p:agro_ferghana_2025",
+        "p:agro_ferghana_2026",
+        "t:agro_indices_districts",
+        "t:agro_indices_districts_ndvi_backup",
+        "t:agro_indices_districts_six_indices_backup",
+        "t:agro_indices_inn",
+        "t:agro_indices_inn_ndvi_backup",
+        "t:agro_indices_inn_six_indices_backup",
+        "t:agro_indices_polygons",
+        "t:agro_indices_regions",
+        "t:agro_indices_regions_ndvi_backup",
+        "t:agro_indices_regions_six_indices_backup",
+        "p:agro_jizzakh_2024",
+        "p:agro_jizzakh_2025",
+        "p:agro_jizzakh_2026",
+        "p:agro_kashkadarya_2024",
+        "p:agro_kashkadarya_2025",
+        "p:agro_kashkadarya_2026",
+        "p:agro_kharezm_2025",
+        "p:agro_kharezm_2026",
+        "p:agro_namangan_2024",
+        "p:agro_namangan_2025",
+        "p:agro_namangan_2026",
+        "p:agro_navoi_2025",
+        "p:agro_navoi_2026",
+        "p:agro_ploughed_land",
+        "p:agro_QQR_2025",
+        "p:agro_qqr_2026",
+        "p:agro_reserve_land",
+        "p:agro_samarkhand_2024",
+        "p:agro_samarkhand_2025",
+        "p:agro_samarkhand_2026",
+        "p:agro_sirdarya_2025",
+        "p:agro_sukhandarya_2025",
+        "p:agro_surkhandarya_2024",
+        "p:agro_surkhandarya_2026",
+        "p:agro_syrdarya_2026",
+        "t:agro_table_data",
+        "p:agro_tashkent_2024",
+        "p:agro_tashkent_2025",
+        "p:agro_tashkent_2026",
+        "p:agro_unused_land",
+        "t:agro_vh_summary"
+      ]
+    },
+    {
+      "id": "db-ecogis",
+      "kind": "database",
+      "title": "ecogis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (ecogis, sde). Ekologiya: havo ifloslanish manbalari, Toza havo loyihasi, daryo muhofaza hududlari, muhofaza etiladigan hududlar va shoʻrlanish monitoringi.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:air_brick_factory",
+        "p:air_chiqindi_saqlash_joylari",
+        "p:air_greenhouse",
+        "p:air_IES",
+        "n:air_texnogen_xavf_yuqori",
+        "p:air_Uzb_Oman",
+        "p:cleanair_database",
+        "p:cleanair_green",
+        "p:cleanair_heat",
+        "p:cleanair_mfy",
+        "p:cleanair_trees",
+        "p:ecology_daryo_muhofazasi",
+        "t:ecology_daryo_muhofazasi__ATTACH",
+        "r:ecology_daryo_muhofazasi__ATTACHREL",
+        "p:ecology_database",
+        "t:ecology_database__ATTACH",
+        "r:ecology_database__ATTACHREL",
+        "p:ecology_licenseXD",
+        "p:ecology_muhofaza_hududlari",
+        "p:ecology_muhofaza_hududlaridagi_obyektlar",
+        "p:salinization_Border",
+        "p:salinization_kollar",
+        "p:salinization_muhofazaa",
+        "t:salinization_NDVI",
+        "t:salinization_NDWI",
+        "p:salinization_object",
+        "t:salinization_table"
+      ]
+    },
+    {
+      "id": "db-ffgis",
+      "kind": "database",
+      "title": "ffgis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (ffgis, sde). Space FieldFire Monitoring: dala yongʻinlari, tumanlar, inspeksiyalar va ilova foydalanuvchilari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "t:app_settings",
+        "t:districts",
+        "p:ff_district",
+        "p:fieldfire_database",
+        "t:fieldfire_inspactions",
+        "o:fieldfire_table",
+        "t:fieldfire_users"
+      ]
+    },
+    {
+      "id": "db-forestgis",
+      "kind": "database",
+      "title": "forestgis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (forestgis, sde). Oʻrmon va daraxtlar: oʻrmon fondi yerlari, qoplam turlari, noqonuniy holatlar, yaylovlar, hokimiyat qatlamlari hamda 2024–2025 yillardagi daraxt qoplami (viloyatlar boʻyicha qismlarga boʻlingan).",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:agrobank_cropagro",
+        "p:forest_agroindustry_orchard",
+        "p:forest_border",
+        "p:forest_border_illegal",
+        "p:forest_cover_types",
+        "p:forest_cover_types_monitoring",
+        "p:forest_database",
+        "p:forest_illegal",
+        "p:forest_mapping_database",
+        "p:forest_regions_info",
+        "p:forestry_fund_cover",
+        "p:forestry_fund_cover_monitoring",
+        "p:forestry_fund_lands",
+        "p:hokimyat_bog",
+        "p:hokimyat_mfy",
+        "p:hokimyat_tuman",
+        "p:lands_database",
+        "p:pasture_database",
+        "p:pasture_hexagon",
+        "p:pasture_last",
+        "p:tree_2024_andijan_part1",
+        "p:tree_2024_angijan_part2",
+        "p:tree_2024_ferghana_part1",
+        "p:tree_2024_ferghana_part2",
+        "p:tree_2024_ferghana_part3",
+        "p:tree_2024_ferghana_part4",
+        "p:tree_2024_ferghana_part5",
+        "p:tree_2024_jizzakh_part1",
+        "p:tree_2024_jizzakh_part2",
+        "p:tree_2024_jizzakh_part3",
+        "p:tree_2024_jizzakh_part4",
+        "p:tree_2024_jizzakh_part5",
+        "p:tree_2024_kashkadarya_part1",
+        "p:tree_2024_kashkadarya_part2",
+        "p:tree_2024_kashkadarya_part3",
+        "p:tree_2024_kashkadarya_part4",
+        "p:tree_2024_kashkadarya_part5",
+        "p:tree_2024_kashkadarya_part6",
+        "p:tree_2024_kashkadarya_part7",
+        "p:tree_2024_namangan_part1",
+        "p:tree_2024_namangan_part2",
+        "p:tree_2024_namangan_part3",
+        "p:tree_2024_samarkhand_part1",
+        "p:tree_2024_samarkhand_part2",
+        "p:tree_2024_samarkhand_part3",
+        "p:tree_2024_samarkhand_part4",
+        "p:tree_2024_samarkhand_part5",
+        "p:tree_2024_samarkhand_part6",
+        "p:tree_2024_samarkhand_part7",
+        "p:tree_2024_sirdarya",
+        "p:tree_2024_surkhandarya_part1",
+        "p:tree_2024_surkhandarya_part2",
+        "p:tree_2024_surkhandarya_part3",
+        "p:tree_2024_surkhandarya_part4",
+        "p:tree_2024_surkhandarya_part5",
+        "p:tree_2024_surkhandarya_part6",
+        "p:tree_2024_surkhandarya_part7",
+        "p:tree_2024_surkhandarya_part8",
+        "p:tree_2024_surkhandarya_part9",
+        "p:tree_2024_surkhandarya_part10",
+        "p:tree_2024_surkhandarya_part11",
+        "p:tree_2024_surkhandarya_part12",
+        "p:tree_2024_tashkent_part1",
+        "p:tree_2024_tashkent_part2",
+        "p:tree_2024_tashkent_part3",
+        "p:tree_2024_tashkent_part4",
+        "p:tree_2024_tashkent_part5",
+        "p:tree_2024_tashkent_part6",
+        "p:tree_2024_tashkent_part7",
+        "p:tree_2025_bukhara_part1",
+        "p:tree_2025_bukhara_part2",
+        "p:tree_2025_bukhara_part3",
+        "p:tree_2025_bukhara_part4",
+        "p:tree_2025_bukhara_part5",
+        "p:tree_2025_kharezm_part1",
+        "p:tree_2025_kharezm_part2",
+        "p:tree_2025_kharezm_part3",
+        "p:tree_2025_navoi_p1",
+        "p:tree_2025_navoi_p2",
+        "p:tree_2025_qqr_part1",
+        "p:tree_2025_qqr_part2",
+        "p:tree_2025_qqr_part3",
+        "p:tree_2025_qqr_part4",
+        "p:tree_2025_qqr_part5",
+        "p:tree_2025_qqr_part6",
+        "p:tree_2025_qqr_part7",
+        "p:tree_2025_qqr_part8",
+        "p:tree_2025_qqr_part9",
+        "p:tree_2025_qqr_part10",
+        "p:tree_2025_qqr_part11",
+        "p:tree_2025_qqr_part12",
+        "p:tree_2025_qqr_part13",
+        "p:tree_2025_qqr_part14",
+        "p:tree_2025_qqr_part15",
+        "p:tree_2025_qqr_part16",
+        "p:tree_2025_qqr_part17",
+        "p:tree_2025_qqr_part18",
+        "p:tree_2025_qqr_part19",
+        "p:tree_2025_qqr_part20",
+        "p:tree_2025_qqr_part21",
+        "p:tree_2025_qqr_part22",
+        "p:tree_2025_qqr_part23"
+      ]
+    },
+    {
+      "id": "db-geogis",
+      "kind": "database",
+      "title": "geogis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (geogis, sde). Space Geo Monitoring va Geologiya Marksheyder: geologik obyektlar bazasi, litsenziya maydonlari (GO, GRR, nometall, XD) va geomodul.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:geogis_database",
+        "t:geogis_database__ATTACH",
+        "r:geogis_database__ATTACHREL",
+        "p:geogis_licenseGO",
+        "p:geogis_licenseGRR",
+        "p:geogis_licensenonmetallic",
+        "p:geogis_licenseXD",
+        "p:geomodul_database"
+      ]
+    },
+    {
+      "id": "db-landgis",
+      "kind": "database",
+      "title": "landgis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (landgis, sde). Space Land Monitoring: yer maʼlumotlari manbasi, yashil makon, noqonuniy yer egallash va kanallar, investitsiya obyektlari, fuqarolar murojaatlari va SGM hududi.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:hokimyat_greenspace",
+        "p:hokimyat_investitsiya",
+        "t:hokimyat_investitsiya__ATTACH",
+        "r:hokimyat_investitsiya__ATTACHREL",
+        "p:hokimyat_land_illegal",
+        "l:hokimyat_land_illegal_canal",
+        "p:hokimyat_land_illegal_canal_buffer",
+        "p:land_datasource",
+        "t:land_datasource__ATTACH",
+        "r:land_datasource__ATTACHREL",
+        "o:land_datasource_backup_20261118",
+        "p:land_greenspace_database",
+        "t:land_greenspace_database__ATTACH",
+        "r:land_greenspace_database__ATTACHREL",
+        "o:murojaat_deleted_archive",
+        "o:murojaat_temp_ip",
+        "p:murojat",
+        "t:murojat__ATTACH",
+        "r:murojat__ATTACHREL",
+        "o:murojat_api_test",
+        "p:sgm_territory_area"
+      ]
+    },
+    {
+      "id": "db-monitoring",
+      "kind": "database",
+      "title": "monitoring",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (monitoring, sde). Monitoring Users: foydalanuvchilar, administratorlar, API kalitlari, audit jurnali, IP geolokatsiya va vazifalar monitoringi.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "t:public.api_key",
+        "t:public.audit_log",
+        "t:admin_user",
+        "t:geoip",
+        "t:monitoringinfo",
+        "t:task_monitoring",
+        "t:userclient"
+      ]
+    },
+    {
+      "id": "db-seismogis",
+      "kind": "database",
+      "title": "seismogis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (seismogis, sde). Space LandSlide Monitoring va Seismo Quake: Oqrabot, Qamchiq va Taxtaqoracha hududlaridagi InSAR surilish nuqtalari, zilzila epitsentrlari va magnituda zonalari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "n:lslide_oqrabot_south_ascending_raw",
+        "n:lslide_oqrabot_south_decending_raw",
+        "n:lslide_oqrabot_south_eastwest",
+        "n:lslide_oqrabot_south_vertical",
+        "n:lslide_qamchiq_ascending",
+        "n:lslide_qamchiq_descending",
+        "n:lslide_qamchiq_eastwest",
+        "n:lslide_qamchiq_vertical",
+        "n:lslide_taxtaqoracha_ascending",
+        "n:lslide_taxtaqoracha_descending",
+        "n:lslide_taxtaqoracha_eastwest",
+        "n:lslide_taxtaqoracha_vertical",
+        "n:quake_epicenter",
+        "p:quake_magnitude_zone",
+        "n:quake_points",
+        "p:quake_zone"
+      ]
+    },
+    {
+      "id": "db-siltationgis",
+      "kind": "database",
+      "title": "siltationgis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (siltationgis, sde). Space Siltation Monitoring: suv omborlari loyqa chuqurligi, kunlik sensor maʼlumotlari, dambalar va mobil ilova grafiklari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "t:mv_silt_current_year_region",
+        "t:mv_silt_depths_year_region",
+        "t:silt_daily_sensor",
+        "t:silt_dambs",
+        "p:silt_depths_feature",
+        "n:silt_depths_points",
+        "p:silt_mobile_chart",
+        "t:silt_mobile_chart__ATTACH",
+        "r:silt_mobile_chart__ATTACHREL"
+      ]
+    },
+    {
+      "id": "db-tcgis",
+      "kind": "database",
+      "title": "tcgis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (tcgis, sde). Space TreeCut Monitoring: daraxt kesish holatlari, inspeksiyalar, admin panel, Telegram bot va Django xizmat jadvallari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "t:admin_panel_botadmin",
+        "t:admin_panel_botsettings",
+        "t:admin_panel_clientaccount",
+        "t:admin_panel_clientaccount_districts",
+        "t:admin_panel_clientaccount_users",
+        "t:admin_panel_countorder",
+        "t:admin_panel_deforestationinspection",
+        "t:admin_panel_district",
+        "t:admin_panel_history",
+        "t:admin_panel_inspectionevidence",
+        "t:admin_panel_mahalla",
+        "t:admin_panel_mailing",
+        "t:admin_panel_mailing_media_files",
+        "t:admin_panel_mailing_recipients",
+        "t:admin_panel_mediafile",
+        "t:admin_panel_orders",
+        "t:admin_panel_potentialdeforestationcase",
+        "t:admin_panel_region",
+        "t:admin_panel_region_staff_members",
+        "t:admin_panel_service",
+        "t:admin_panel_territory_view",
+        "t:admin_panel_userlocationtrack",
+        "t:admin_panel_users",
+        "t:auth_group",
+        "t:auth_group_permissions",
+        "t:auth_permission",
+        "t:auth_user",
+        "t:auth_user_groups",
+        "t:auth_user_user_permissions",
+        "o:deforestation_cases_arcgis_view",
+        "o:deforestation_cases_open_view",
+        "t:django_admin_log",
+        "t:django_celery_beat_clockedschedule",
+        "t:django_celery_beat_crontabschedule",
+        "t:django_celery_beat_intervalschedule",
+        "t:django_celery_beat_periodictask",
+        "t:django_celery_beat_periodictasks",
+        "t:django_celery_beat_solarschedule",
+        "t:django_content_type",
+        "t:django_migrations",
+        "t:django_session",
+        "t:inspector_rating",
+        "t:telegrambot_bot",
+        "p:treecut_database",
+        "p:tcgis.KhayotTTTest"
+      ]
+    },
+    {
+      "id": "db-watergis",
+      "kind": "database",
+      "title": "watergis",
+      "description": "PostgreSQL 10 · ArcGIS Enterprise geodatabase (watergis, sde). Space Water Monitoring: kanallar, kollektorlar, quduqlar, nasos stansiyalari, gidropostlar, dambalar, viloyatlar boʻyicha sugʻoriladigan maydonlar va baliq hovuzlari.",
+      "roots": [
+        "database"
+      ],
+      "tables": [
+        "p:hokimyat_baliq_hovuz",
+        "t:hokimyat_baliq_hovuz__ATTACH",
+        "r:hokimyat_baliq_hovuz__ATTACHREL",
+        "p:hokimyat_border_shadow",
+        "p:hokimyat_stt_monitoring",
+        "t:hokimyat_stt_monitoring__ATTACH",
+        "r:hokimyat_stt_monitoring__ATTACHREL",
+        "t:mv_water_channels_region",
+        "t:mv_water_table_year_season_region_crop",
+        "p:water_dambs",
+        "p:water_ferghana_2024",
+        "p:water_ferghana_2025",
+        "p:water_ferghana_2026",
+        "n:water_gidropost",
+        "l:water_kanallar",
+        "p:water_kashkadarya_2024",
+        "p:water_kashkadarya_2025",
+        "p:water_kashkadarya_2026",
+        "l:water_kollektor",
+        "n:water_kuzquduq",
+        "n:water_nasos",
+        "p:water_samarkhand_2024",
+        "p:water_samarkhand_2025",
+        "p:water_samarkhand_2026",
+        "n:water_sugquduq",
+        "p:water_syrdarya_2026",
+        "t:water_table"
+      ]
+    }
+  ],
+  "tablesLabel": "Jadvallar va qatlamlar",
+  "tableUnit": "jadval"
+}
