@@ -1,9 +1,13 @@
 {
-  "dataVersion": 14,
+  "dataVersion": 17,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
-  "rootsLabel": "Platformalar",
-  "peopleLabel": "kishi",
+  "rootsLabel": "Tizimlar",
+  "peopleLabel": "ishtirokchilar",
+  "peopleUnit": "ishtirokchi",
+  "pinFirst": [
+    "Rustamov Firdavs Shuxrat oʻgʻli"
+  ],
   "allLabel": "Barcha xodimlar",
   "subLabel": "Ichki loyihalar",
   "positionLabel": "Lavozim",
@@ -165,15 +169,15 @@
           "photo": ""
         },
         {
-          "name": "Azamxoʻjayev Sanjarxoʻja",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
           "photo": ""
         }
       ],
@@ -361,15 +365,15 @@
           "photo": ""
         },
         {
-          "name": "Azamxoʻjayev Sanjarxoʻja",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
           "photo": ""
         }
       ]
@@ -397,15 +401,15 @@
           "photo": ""
         },
         {
-          "name": "Axatov Xurshid Jamshed oʻgʻli",
-          "position": "Bosh mutaxassis",
-          "role": "ArcGIS Enterprise + Database",
-          "photo": ""
-        },
-        {
           "name": "Karamanov Nurzod Xakim oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
           "photo": ""
         }
       ]
@@ -432,15 +436,15 @@
           "photo": ""
         },
         {
-          "name": "Axatov Xurshid Jamshed oʻgʻli",
-          "position": "Bosh mutaxassis",
-          "role": "ArcGIS Enterprise + Database",
-          "photo": ""
-        },
-        {
           "name": "Karamanov Nurzod Xakim oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
+          "photo": ""
+        },
+        {
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
           "photo": ""
         }
       ],
@@ -466,14 +470,14 @@
       "image": "shots/fieldfire.jpg",
       "people": [
         {
-          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
-          "position": "1-toifali mutaxassis",
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
           "role": "Frontend",
           "photo": ""
         },
         {
-          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
-          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
         },
@@ -560,17 +564,17 @@
       "image": "shots/uzspaceview.jpg",
       "people": [
         {
-          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
           "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
           "role": "Frontend",
           "photo": "",
           "work": "Frontend qismi: sarlavha paneli, “Hududlar” va “Tasvirlar” panellari, filtrlar, chizish va xarita asboblari, rastr tahlili, rastrlarni taqqoslash, relyef va balandlik paneli hamda rastrlarni yuklab olish oynasi interfeysini ishlab chiqish; vidjetlarni ImageServer mozaika xizmatlari bilan integratsiya qilish."
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
         },
         {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
@@ -611,15 +615,15 @@
           "photo": ""
         },
         {
-          "name": "Azamxoʻjayev Sanjarxoʻja",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
           "photo": ""
         }
       ],
@@ -644,17 +648,17 @@
       "image": "shots/agrobank.jpg",
       "people": [
         {
-          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
           "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
           "role": "Frontend",
           "photo": "",
           "work": "Frontend qismi: sarlavha paneli, respublika xaritasi, “Umumiy maʼlumotlar”, KPI kartochkalari, “Hududlar kesimida statistika”, “Ekin holati”, “Kontur boʻyicha suratlar” va “Indekslar dinamikasi” bloklarini ishlab chiqish; Ekin (SMC) va CropAgro manbalarini ulash, Excel va video yuklab olish funksiyalarini amalga oshirish."
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
         },
         {
           "name": "Xafizov Xalim Salimovich",
@@ -696,6 +700,12 @@
       "image": "shots/cleanair.jpg",
       "people": [
         {
+          "name": "Tangirov Xayotbek",
+          "position": "1-toifali mutaxassis",
+          "role": "Mobil ilova + Backend",
+          "photo": ""
+        },
+        {
           "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
@@ -705,12 +715,6 @@
           "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
-          "photo": ""
-        },
-        {
-          "name": "Tangirov Xayotbek",
-          "position": "1-toifali mutaxassis",
-          "role": "Mobil ilova + Backend",
           "photo": ""
         }
       ],
@@ -780,13 +784,13 @@
       "image": "shots/geo.jpg",
       "people": [
         {
-          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
         },
         {
-          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
@@ -831,13 +835,13 @@
       "image": "shots/land.jpg",
       "people": [
         {
-          "name": "Karamanov Nurzod Xakim oʻgʻli",
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
         },
         {
-          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "name": "Karamanov Nurzod Xakim oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
@@ -909,15 +913,15 @@
       "image": "shots/hokimiyat.jpg",
       "people": [
         {
-          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Xafizov Xalim Salimovich",
           "position": "1-toifali mutaxassis",
           "role": "Backend + Database",
+          "photo": ""
+        },
+        {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
           "photo": ""
         },
         {
@@ -1045,13 +1049,13 @@
           "photo": ""
         },
         {
-          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
         },
         {
-          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "name": "Azamxoʻjayev Sanjarxoʻja",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
@@ -1090,14 +1094,14 @@
           "photo": ""
         },
         {
-          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
-          "position": "Yetakchi mutaxassis",
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
         },
         {
-          "name": "Axatov Xurshid Jamshed oʻgʻli",
-          "position": "Bosh mutaxassis",
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
         }
@@ -1154,6 +1158,12 @@
           "photo": ""
         },
         {
+          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": ""
+        },
+        {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
@@ -1163,12 +1173,6 @@
           "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
-          "photo": ""
-        },
-        {
-          "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
           "photo": ""
         }
       ],
@@ -1193,12 +1197,6 @@
       "image": "shots/seismo.jpg",
       "people": [
         {
-          "name": "Azamxoʻjayev Sanjarxoʻja",
-          "position": "1-toifali mutaxassis",
-          "role": "Frontend",
-          "photo": ""
-        },
-        {
           "name": "Fasixitdinov Niyoziddin Muxsin oʻgʻli",
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
@@ -1208,6 +1206,12 @@
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Azamxoʻjayev Sanjarxoʻja",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
           "photo": ""
         },
         {
@@ -1271,14 +1275,14 @@
       "image": "shots/gps.jpg",
       "people": [
         {
-          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
-          "position": "Yetakchi mutaxassis",
+          "name": "Axatov Xurshid Jamshed oʻgʻli",
+          "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
         },
         {
-          "name": "Axatov Xurshid Jamshed oʻgʻli",
-          "position": "Bosh mutaxassis",
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
         }
@@ -1339,12 +1343,6 @@
       "image": "shots/3d.jpg",
       "people": [
         {
-          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
-          "position": "Yetakchi mutaxassis",
-          "role": "ArcGIS Enterprise + Database",
-          "photo": ""
-        },
-        {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
@@ -1352,6 +1350,12 @@
         },
         {
           "name": "Tursunov Otabek Ulugʻbek oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
