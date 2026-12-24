@@ -1,5 +1,5 @@
 {
-  "dataVersion": 17,
+  "dataVersion": 27,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
   "rootsLabel": "Tizimlar",
@@ -7,6 +7,9 @@
   "peopleUnit": "ishtirokchi",
   "pinFirst": [
     "Rustamov Firdavs Shuxrat oʻgʻli"
+  ],
+  "pinFirstAi": [
+    "Mahmudxoʻjayev Farhod Furqatovich"
   ],
   "allLabel": "Barcha xodimlar",
   "subLabel": "Ichki loyihalar",
@@ -80,6 +83,36 @@
       "direct": true,
       "itemsLabel": "Ishlab chiqilgan loyihalar soni",
       "locked": true
+    },
+    {
+      "id": "sso",
+      "title": "SSO",
+      "subtitle": "Yagona kirish tizimi",
+      "accent": "#f0876a",
+      "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Team lead",
+          "role": "Team lead",
+          "photo": ""
+        }
+      ],
+      "direct": true,
+      "locked": true,
+      "countLabel": "TIZIMLAR",
+      "itemsLabel": "Bogʻlangan tizimlar soni",
+      "itemsText": "bogʻlangan tizim",
+      "noteTitle": "SGM",
+      "description": "SGM (Space Government Monitoring) — kosmik monitoring natijalarini yagona veb-platformada jamlaydigan tizim."
+    },
+    {
+      "id": "ai",
+      "title": "AI loyihalari",
+      "subtitle": "Sunʼiy intellekt loyihalari",
+      "accent": "#6fb6ff",
+      "itemsLabel": "AI loyihalari soni",
+      "itemsText": "AI loyihasi",
+      "featuresLabel": "Bajarilgan ishlar"
     }
   ],
   "staff": [
@@ -132,6 +165,21 @@
       "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
       "position": "Yetakchi mutaxassis",
       "photo": ""
+    },
+    {
+      "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+      "position": "Team lead",
+      "photo": ""
+    },
+    {
+      "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+      "position": "UI/UX dizayner",
+      "photo": ""
+    },
+    {
+      "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+      "position": "UI/UX dizayner",
+      "photo": ""
     }
   ],
   "projects": [
@@ -179,6 +227,18 @@
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -215,6 +275,25 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Boxodirov Jaxongir Ravshanbekovich",
+          "position": "Backend dasturchi",
+          "role": "Backend",
+          "photo": "",
+          "guest": true
         }
       ],
       "group": "other"
@@ -261,6 +340,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -304,6 +395,18 @@
           "position": "1-toifali mutaxassis",
           "role": "Backend + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -375,6 +478,18 @@
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ]
     },
@@ -411,6 +526,18 @@
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ]
     },
@@ -446,6 +573,18 @@
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "image": "shots/eco-protected.jpg"
@@ -492,6 +631,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "parent": "eco"
@@ -538,6 +689,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -581,6 +744,18 @@
           "position": "Bosh mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -625,6 +800,18 @@
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -677,6 +864,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -716,6 +915,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -762,6 +973,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -812,6 +1035,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -857,6 +1092,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -889,6 +1136,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -929,6 +1188,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -968,6 +1239,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "main"
@@ -1065,6 +1348,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "parent": "forest"
@@ -1104,6 +1399,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -1125,6 +1432,18 @@
       ],
       "image": "shots/landslide.jpg",
       "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Team lead",
+          "photo": "",
+          "role": "Team lead"
+        },
+        {
+          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
+          "position": "Yetakchi mutaxassis",
+          "role": "ArcGIS Enterprise + Database",
+          "photo": ""
+        },
         {
           "name": "Axatov Xurshid Jamshed oʻgʻli",
           "position": "Bosh mutaxassis",
@@ -1174,6 +1493,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -1219,6 +1550,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -1251,6 +1594,18 @@
           "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "users",
@@ -1275,16 +1630,10 @@
       "image": "shots/gps.jpg",
       "people": [
         {
-          "name": "Axatov Xurshid Jamshed oʻgʻli",
-          "position": "Bosh mutaxassis",
-          "role": "ArcGIS Enterprise + Database",
-          "photo": ""
-        },
-        {
-          "name": "Nuraliyev Mirjalol Uchqun oʻgʻli",
-          "position": "Yetakchi mutaxassis",
-          "role": "ArcGIS Enterprise + Database",
-          "photo": ""
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Team lead",
+          "photo": "",
+          "role": "Team lead"
         }
       ],
       "group": "other"
@@ -1322,6 +1671,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other",
@@ -1359,6 +1720,18 @@
           "position": "Yetakchi mutaxassis",
           "role": "ArcGIS Enterprise + Database",
           "photo": ""
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "photo": "",
+          "role": "UI/UX dizayn"
         }
       ],
       "group": "other"
@@ -1906,6 +2279,1824 @@
         "n:water_sugquduq",
         "p:water_syrdarya_2026",
         "t:water_table"
+      ]
+    },
+    {
+      "id": "sso-sgm",
+      "kind": "system",
+      "title": "SGM",
+      "description": "Space Government Monitoring — SSO orqali yagona kirish bilan bogʻlangan tizim.",
+      "roots": [
+        "sso"
+      ]
+    },
+    {
+      "id": "ai-yaylov",
+      "kind": "ai",
+      "title": "Yaylov",
+      "description": "Sunʼiy yoʻldosh tasvirlari asosida yaylovlar holatini monitoring qilish va koʻp vaqtli tasvirlar asosida oʻsimlik qoplamini yaqin davrlar uchun prognozlash.",
+      "features": [
+        "Qashqadaryo viloyati boʻyicha 01.01.2017–02.11.2026 davri uchun RGB+NIR sunʼiy yoʻldosh tasvirlari (10 m, har 15 kunda) va meteomaʼlumotlar yigʻildi (~206 GB).",
+        "Ajratilgan yaylovlar dataseti tayyorlandi; ContextFormer modeli tanlanib, kerakli muddatlarga moslashtirildi; 15 kunlik prognoz namunalari olindi.",
+        "Qashqadaryo va Navoiy viloyatlari uchun 15, 30 va 45 kunlik prognoz modellari oʻqitildi; tekshirishni talab qiladigan hududlar avtomatik ajratiladi.",
+        "PastureMonitor platformasida prognoz, tekshiruv hududlari hamda PDF va Excel hisobotlari mavjud."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/yaylov-8.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/yaylov-1.jpg",
+          "caption": "ContextFormer modelining sinov natijasi"
+        },
+        {
+          "image": "shots/ai/yaylov-2.jpg",
+          "caption": "ContextFormer modelining navbatdagi sinov natijasi"
+        },
+        {
+          "image": "shots/ai/yaylov-3.jpg",
+          "caption": "Yaylov tasvirining keyingi 15 kunlik prognozi"
+        },
+        {
+          "image": "shots/ai/yaylov-4.jpg",
+          "caption": "Boshqa uchastka uchun 15 kunlik prognoz natijasi"
+        },
+        {
+          "image": "shots/ai/yaylov-5.jpg",
+          "caption": "Navoiy viloyati uchun 15 kunlik NDVI prognozi va haqiqiy kuzatuv"
+        },
+        {
+          "image": "shots/ai/yaylov-6.jpg",
+          "caption": "NDVI qiymatining oldingi yillardagi oʻrtacha qiymatdan ogʻishi"
+        },
+        {
+          "image": "shots/ai/yaylov-7.jpg",
+          "caption": "Qashqadaryo viloyati uchun 30 kunlik NDVI prognozi"
+        },
+        {
+          "image": "shots/ai/yaylov-8.jpg",
+          "caption": "PastureMonitor platformasida prognoz va kuzatuvni taqqoslash"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kamalov Islom Toshtemirovich",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha boshqaruvchisi (PM)"
+        },
+        {
+          "name": "Muhammadjonov Muzaffar Maqsudjon oʻgʻli",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Saidov Abrorbek Abdusamad oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi (modellar va platforma)"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Boxodirov Jaxongir Ravshanbekovich",
+          "position": "Backend dasturchi",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-lep",
+      "kind": "ai",
+      "title": "Elektr uzatish tarmoqlari (LEP)",
+      "description": "Sunʼiy intellekt va dronlardan olingan maʼlumotlar yordamida elektr uzatish liniyalari, tayanchlar va izolyatorlar holatini monitoring qilish.",
+      "features": [
+        "RGB va termal tasvirlar asosida izolyatorlar va tayanchlar holatini baholash modellari ishlab chiqildi.",
+        "LiDAR asosida tayanchlarning raqamli 3D egizagi yaratildi.",
+        "Elektr tarmoqlari xaritasi tayyorlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Qoyirov Mirzohid Moʻmin oʻgʻli",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Ablyametov Seyar Murat oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi (tahlil va optimallashtirish)"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        },
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI (ishchi guruh)"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Backend dasturchi",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Xafizov Xalim Salimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
+          "position": "Backend dasturchi",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        },
+        {
+          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-superres",
+      "kind": "ai",
+      "title": "Super-resolution",
+      "description": "Sunʼiy intellekt modellari yordamida sunʼiy yoʻldosh tasvirlarining fazoviy aniqligini oshirish va batafsilroq tasvirlar olish.",
+      "features": [
+        "Aniqlikni oshirishning 4 ta modeli ishlab chiqildi: 10 m → 5, 2,5 va 1 m, shuningdek 3 m → 0,5 m.",
+        "Toshkent va Samarqand uchun 1 m → 0,5 m modeli ishlab chiqildi.",
+        "Toʻrtta modelning barchasi Backend bilan integratsiya qilindi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/superres-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/superres-1.jpg",
+          "caption": "Sirdaryo viloyati boʻyicha 10 m va 1 m aniqlikdagi tasvirlarni taqqoslash"
+        },
+        {
+          "image": "shots/ai/superres-2.jpg",
+          "caption": "Xorazm viloyatida uch xil aniqlikdagi model natijalari"
+        },
+        {
+          "image": "shots/ai/superres-3.jpg",
+          "caption": "Toshkent aeroportining 1 m va 0,5 m aniqlikdagi tasvirlari"
+        },
+        {
+          "image": "shots/ai/superres-4.jpg",
+          "caption": "Samarqand shahridagi bino tomi tasvirining aniqlashtirilishi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kamalov Islom Toshtemirovich",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Saidov Abrorbek Abdusamad oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (arxitektura va dataset)"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI (ishchi guruh)"
+        },
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI (ishchi guruh)"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Boxodirov Jaxongir Ravshanbekovich",
+          "position": "Backend dasturchi",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-kadastr",
+      "kind": "ai",
+      "title": "Kadastr",
+      "description": "Turli sanalardagi sunʼiy yoʻldosh tasvirlarini taqqoslab, qurilishdagi oʻzgarishlarni avtomatik aniqlash.",
+      "features": [
+        "14 ta hudud boʻyicha 2024 va 2025-yil tasvirlari solishtirildi.",
+        "Oʻzgarishlarni aniqlovchi AI modeli oʻqitildi, oʻzgarishlar qatlami tayyorlandi.",
+        "Cadastre Monitor va CD Verify servislari ishlab chiqildi.",
+        "Surxondaryo uchun binolar soni va maydonini koʻrsatuvchi “Binolar” platformasi ishlab chiqildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/kadastr-3.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/kadastr-1.jpg",
+          "caption": "2024 va 2025-yil tasvirlarida aniqlangan qurilish oʻzgarishlari"
+        },
+        {
+          "image": "shots/ai/kadastr-2.jpg",
+          "caption": "CD Verify dasturida obyekt konturini tekshirish va tahrirlash"
+        },
+        {
+          "image": "shots/ai/kadastr-3.jpg",
+          "caption": "Cadastre Monitor xaritasida aniqlangan oʻzgarishlar"
+        },
+        {
+          "image": "shots/ai/kadastr-4.jpg",
+          "caption": "Bitta obyektning ikki yildagi tasvirlarini taqqoslash"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kamalov Islom Toshtemirovich",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha boshqaruvchisi (PM)"
+        },
+        {
+          "name": "Saidov Abrorbek Abdusamad oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (datasetni tayyorlash)"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Hamijrochi (Backend)"
+        },
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-geologiya",
+      "kind": "ai",
+      "title": "Geologiya",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari asosida karyerlarni va noruda foydali qazilma konlaridagi oʻzgarishlarni aniqlash.",
+      "features": [
+        "Buxoro, Qashqadaryo va Samarqand viloyatlarida 12 017 ta kontur belgilandi.",
+        "Buxoro va Qashqadaryo viloyatlarida 9 975 ta taxminiy karyer aniqlandi.",
+        "Karyer Monitor’da tekshirilgan 100 ta uchastkadan 33 tasi karyer boʻlib chiqdi.",
+        "Respublika boʻyicha 75 ta uchastkada 11 086 ta karyer ajratildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/geologiya-2.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/geologiya-1.jpg",
+          "caption": "Qashqadaryo viloyatida model aniqlagan karyer konturi"
+        },
+        {
+          "image": "shots/ai/geologiya-2.jpg",
+          "caption": "Karyer Monitorʼda 2024 va 2025-yil tasvirlarini taqqoslash"
+        },
+        {
+          "image": "shots/ai/geologiya-3.jpg",
+          "caption": "Sentinel-1 radar tasvirida U-Net modeli aniqlagan karyer konturi"
+        },
+        {
+          "image": "shots/ai/geologiya-4.jpg",
+          "caption": "Radar tasvirida ekspertlar belgilagan karyer konturi"
+        },
+        {
+          "image": "shots/ai/geologiya-5.jpg",
+          "caption": "U-Net modeli aniqlagan karyer poligonlari veb-xaritada"
+        }
+      ],
+      "people": [
+        {
+          "name": "Qoyirov Mirzohid Moʻmin oʻgʻli",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Saidov Abrorbek Abdusamad oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-hosildorlik",
+      "kind": "ai",
+      "title": "Hosildorlik",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari va ob-havo asosida paxta va bugʻdoy ekinlarining holati hamda hosildorligini prognozlash.",
+      "features": [
+        "2024–2025-yillar uchun sunʼiy yoʻldosh tasvirlari va meteomaʼlumotlar yigʻildi.",
+        "Paxta va bugʻdoy dalalari dataseti tayyorlandi.",
+        "Dalalar holatini 15–60 kunga prognozlovchi 8 ta model ishlab chiqildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/hosildorlik-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/hosildorlik-1.jpg",
+          "caption": "Toʻrtta boshlangʻich raster asosida prognoz qiluvchi model natijasi"
+        },
+        {
+          "image": "shots/ai/hosildorlik-2.jpg",
+          "caption": "Toʻrtta raster qabul qiluvchi modelning boshqa sinov namunalari"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kamalov Islom Toshtemirovich",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha boshqaruvchisi (PM)"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-solar",
+      "kind": "ai",
+      "title": "Quyosh panellari (Solar Panel)",
+      "description": "Oʻrnatilgan quyosh panellarini aniqlash va quyosh elektr stansiyalarini joylashtirish uchun hududlarni baholash.",
+      "features": [
+        "Bino tomlaridagi quyosh panellarini aniqlash modeli ishlab chiqildi; Sherobodda F1 koʻrsatkichi 0,96 ni tashkil etdi.",
+        "Surxondaryo viloyatida quyosh elektr stansiyalari uchun mos hududlar aniqlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/solar-2.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/solar-1.jpg",
+          "caption": "Quyosh panellari oʻrnatilgan hududning asl tasviri"
+        },
+        {
+          "image": "shots/ai/solar-2.jpg",
+          "caption": "Xuddi shu hududda quyosh panellarini segmentatsiya qilish natijasi"
+        },
+        {
+          "image": "shots/ai/solar-3.jpg",
+          "caption": "Quyosh panellari joylashgan uchastkaning asl tasviri"
+        },
+        {
+          "image": "shots/ai/solar-4.jpg",
+          "caption": "Quyosh panellarining model yordamida ajratilgan konturlari"
+        },
+        {
+          "image": "shots/ai/solar-5.jpg",
+          "caption": "Quyosh panellarini segmentatsiya qilish modelining sinov natijalari"
+        }
+      ],
+      "people": [
+        {
+          "name": "Qoyirov Mirzohid Moʻmin oʻgʻli",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Modelning yetakchi ijrochisi"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi (modellarni oʻqitish)"
+        },
+        {
+          "name": "Saidov Abrorbek Abdusamad oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (AI Team umumiy belgilash ishlari)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (AI Team umumiy belgilash ishlari)"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        },
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (AI Team umumiy belgilash ishlari)"
+        },
+        {
+          "name": "Xidirov Diyorbek Xusniddin oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (datasetni belgilash)"
+        },
+        {
+          "name": "Nusratullayev Sanjarbek Ziyodullayevich",
+          "position": "Stajer",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (AI Team umumiy belgilash ishlari)"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-railway",
+      "kind": "ai",
+      "title": "Temir yoʻl (Railway)",
+      "description": "Sunʼiy intellekt yordamida temir yoʻl infratuzilmasini monitoring qilish va yoʻl nuqsonlarini aniqlash.",
+      "features": [
+        "Dron tasvirlari asosida relslar, shpallar va mahkamlagichlarni aniqlash modellari ishlab chiqildi.",
+        "Chiqindi, odamlar va poyezdlarni aniqlash amalga oshirildi.",
+        "LiDAR asosida temir yoʻlning 3D koʻrinishi yaratildi (161 mln nuqta)."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/railway-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/railway-1.jpg",
+          "caption": "Temir yoʻl obyektlarini segmentatsiya qilish natijalari"
+        },
+        {
+          "image": "shots/ai/railway-2.jpg",
+          "caption": "LiDAR maʼlumotlari asosida temir yoʻlning uch oʻlchamli koʻrinishi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kamalov Islom Toshtemirovich",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha boshqaruvchisi (PM)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (dataset yigʻish)"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (belgilash va oʻqitish)"
+        },
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (belgilash)"
+        },
+        {
+          "name": "Xidirov Diyorbek Xusniddin oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (belgilash)"
+        },
+        {
+          "name": "Nusratullayev Sanjarbek Ziyodullayevich",
+          "position": "Stajer",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (belgilash)"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-road",
+      "kind": "ai",
+      "title": "Avtoyoʻl (Road Monitoring)",
+      "description": "Aerofotosuratlar va LiDAR maʼlumotlari asosida avtomobil yoʻllari nuqsonlarini avtomatik aniqlash va baholash.",
+      "features": [
+        "Yoriqlar, chuqurlar, yoʻl chiziqlari va qoplama turini aniqlash modellari ishlab chiqildi.",
+        "100 km yoʻlda sinov oʻtkazildi; yoriqlarni aniqlash aniqligi 80% dan yuqori.",
+        "LiDAR maʼlumotlari boʻyicha choʻkishlar, iz hosil boʻlishi (koleya) va IRI koʻrsatkichi aniqlanadi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/road-9.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/road-1.jpg",
+          "caption": "Avtomobil yoʻli chegarasini aniqlash natijasi"
+        },
+        {
+          "image": "shots/ai/road-2.jpg",
+          "caption": "Yoʻl qoplamasidagi yoriqlarni aniqlash natijasi"
+        },
+        {
+          "image": "shots/ai/road-3.jpg",
+          "caption": "Yoʻl chiziqlarini segmentatsiya qilish natijasi"
+        },
+        {
+          "image": "shots/ai/road-4.jpg",
+          "caption": "LiDAR maʼlumotlari asosida aniqlangan yoʻl nuqsoni"
+        },
+        {
+          "image": "shots/ai/road-5.jpg",
+          "caption": "Yoʻl qoplamasidagi nuqson konturi"
+        },
+        {
+          "image": "shots/ai/road-6.jpg",
+          "caption": "Yoʻl nuqsonining segmentatsiya maskasi"
+        },
+        {
+          "image": "shots/ai/road-7.jpg",
+          "caption": "LiDAR maʼlumotlarining uch oʻlchamli koʻrinishi"
+        },
+        {
+          "image": "shots/ai/road-8.jpg",
+          "caption": "LiDAR yordamida yoʻl toʻsiqlarini aniqlash natijasi"
+        },
+        {
+          "image": "shots/ai/road-9.jpg",
+          "caption": "Road Monitoring platformasida yoʻl nuqsonlari xaritasi"
+        },
+        {
+          "image": "shots/ai/road-10.jpg",
+          "caption": "Yoʻl monitoringi natijalarining statistik koʻrsatkichlari"
+        }
+      ],
+      "people": [
+        {
+          "name": "Qoyirov Mirzohid Moʻmin oʻgʻli",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (dataset va modellar)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi (LiDAR)"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        },
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi (LiDAR)"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-air",
+      "kind": "ai",
+      "title": "Air Monitoring",
+      "description": "Sunʼiy yoʻldosh, meteorologik va yer usti maʼlumotlari asosida havo ifloslanishini monitoring qilish va prognozlash.",
+      "features": [
+        "AirMonitoring axborot tizimi va interaktiv xarita ishlab chiqildi.",
+        "48 ta ifloslanish manbasidan iborat reyestr shakllantirildi.",
+        "Toshkent uchun soatlik qadam bilan yetti kunlik sinov hisobi bajarildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Kamalov Islom Toshtemirovich",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha boshqaruvchisi (PM)"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Ijrochi (Backend)"
+        },
+        {
+          "name": "Abidov Akbar Azamat oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "GIS mutaxassisi"
+        }
+      ]
+    },
+    {
+      "id": "ai-onboard",
+      "kind": "ai",
+      "title": "Qishloq xoʻjaligi (On-Board AI)",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari asosida dala chegaralari va qishloq xoʻjaligi ekinlari turlarini aniqlash, ekinlar holatini prognozlash.",
+      "features": [
+        "13 ta hudud boʻyicha PlanetScope tasvirlari tayyorlandi.",
+        "Model bulutlilikni chiqarib tashlaydi va dala chegaralarini ajratadi.",
+        "Ekin turi 81% holatda toʻgʻri aniqlanadi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/onboard-2.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/onboard-1.jpg",
+          "caption": "Qishloq xoʻjaligi hududining asl sunʼiy yoʻldosh tasviri"
+        },
+        {
+          "image": "shots/ai/onboard-2.jpg",
+          "caption": "Dala chegaralari va ekin turlarini tasniflash natijasi"
+        },
+        {
+          "image": "shots/ai/onboard-3.jpg",
+          "caption": "AI yordamida shakllantirilgan ekin turlari xaritasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Qoyirov Mirzohid Moʻmin oʻgʻli",
+          "position": "Loyiha rahbari",
+          "role": "Loyiha boshqaruvi",
+          "photo": "",
+          "work": "Loyiha rahbari"
+        },
+        {
+          "name": "Xidirov Diyorbek Xusniddin oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Ismatova Munisaxon Neʼmat qizi",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Backend dasturchi"
+        },
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Frontend dasturchi"
+        }
+      ]
+    },
+    {
+      "id": "ai-minerals",
+      "kind": "ai",
+      "title": "Foydali qazilmalar atlasi (Non-Metallic Minerals Detection)",
+      "description": "Noruda foydali qazilmalarni sunʼiy yoʻldosh orqali qidirish imkoniyatlarini oʻrganish va istiqbolli uchastkalar xaritalarini yaratish.",
+      "features": [
+        "Masofadan zondlash va AI yordamida noruda foydali qazilmalarni aniqlash usullari oʻrganildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqot ishtirokchisi (natijalarni qabul qilgan)"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqot ishtirokchisi"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqot ishtirokchisi"
+        }
+      ]
+    },
+    {
+      "id": "ai-xgboost",
+      "kind": "ai",
+      "title": "Paxta hosildorligini bashorat qilish (XGBoost)",
+      "description": "Sunʼiy yoʻldosh, meteorologik va tuproq maʼlumotlari asosida XGBoost modeli bilan paxta hosildorligini prognozlash.",
+      "features": [
+        "Sunʼiy yoʻldosh tasvirlari, ERA5 va SoilGrids maʼlumotlari yigʻildi; Sirdaryo viloyati uchun 73 ta belgi (feature) tayyorlandi.",
+        "CatBoost bilan dastlabki tajribalardan soʻng 13 ta hudud uchun XGBoost modellari oʻqitildi va tekshirildi.",
+        "Dalalar kesimida hosildorlik prognozlarini koʻrish uchun xaritali interfeys yaratildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/xgboost-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/xgboost-1.jpg",
+          "caption": "XGBoost modeli yordamida paxta hosildorligi prognozi xaritasi"
+        },
+        {
+          "image": "shots/ai/xgboost-2.jpg",
+          "caption": "Tanlangan dala uchun hosildorlik prognozi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        }
+      ]
+    },
+    {
+      "id": "ai-yieldcalc",
+      "kind": "ai",
+      "title": "Paxta hosildorligini hisoblash (YieldCalculation)",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari asosida paxta hosildorligini hisoblashni avtomatlashtirish va metodikani GRASS GIS’dan Python’ga oʻtkazish.",
+      "features": [
+        "GRASS GIS’dagi maksimal haqiqatga oʻxshashlik (MLC) usuliga asoslangan hosildorlikni hisoblash usuli Python’ga oʻtkazildi.",
+        "Dalalarni toʻrga boʻlish, NDVI hisoblash, modelni oʻqitish, hosildorlik rastrini shakllantirish va kontur boʻyicha oʻrtacha qiymatni hisoblash amalga oshirildi.",
+        "Andijon viloyati maʼlumotlarida natijalar GRASS GIS bilan solishtirildi; konturlar boʻyicha eng katta farq — 0,022 s/ga."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/yieldcalc-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/yieldcalc-1.jpg",
+          "caption": "GRASS GIS va Python dasturlarida hosildorlik hisobini taqqoslash"
+        }
+      ],
+      "people": [
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        }
+      ]
+    },
+    {
+      "id": "ai-croptypes",
+      "kind": "ai",
+      "title": "Ekin turlarini Pythonʼda tasniflash",
+      "description": "Qishloq xoʻjaligi ekinlari va yer qoplami turlarini tasniflash dasturini Python’da ishlab chiqish.",
+      "features": [
+        "Qishloq xoʻjaligi ekinlari va yer qoplami turlarini 10 ta sinfga tasniflovchi Python dasturi ishlab chiqildi.",
+        "Namunalar boʻyicha oʻqitish, hududni tasniflash hamda natijalarni rastr va dala konturlari koʻrinishida chiqarish amalga oshirildi.",
+        "Andijon viloyati maʼlumotlarida natijalar GRASS GIS bilan solishtirildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/croptypes-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/croptypes-1.jpg",
+          "caption": "GRASS GIS va Python dasturlarida ekin turlarini tasniflash natijalari"
+        }
+      ],
+      "people": [
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-parcel",
+      "kind": "ai",
+      "title": "Dala konturlarini aniqlash (Parcel Segmentation)",
+      "description": "Yuqori aniqlikdagi sunʼiy yoʻldosh tasvirlari asosida qishloq xoʻjaligi dalalari chegaralarini avtomatik ajratish.",
+      "features": [
+        "Oʻzbekiston boʻyicha Maxar 0,5 m tasvirlari va vektor namunalardan dataset tayyorlandi (1,4 mln ga yaqin tayl, ~700 GB).",
+        "Dala chegaralarini ajratish modeli oʻqitildi, postprotsessing algoritmi va tahlilchilar uchun desktop ilova ishlab chiqildi.",
+        "Model qoʻshimcha oʻqitilib, Myanma tasvirlariga qoʻllandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/parcel-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/parcel-1.jpg",
+          "caption": "Oʻzbekiston hududida model aniqlagan dala konturlari"
+        },
+        {
+          "image": "shots/ai/parcel-2.jpg",
+          "caption": "Myanma hududida dala chegaralarini aniqlash natijasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Nusratullayev Sanjarbek Ziyodullayevich",
+          "position": "Stajer",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-escato",
+      "kind": "ai",
+      "title": "ESCATO Drought Monitoring",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari, iqlim koʻrsatkichlari va oʻsimlik indekslaridan foydalanib qurgʻoqchilikni monitoring qilish va prognozlash.",
+      "features": [
+        "Sunʼiy yoʻldosh va iqlim maʼlumotlari, jumladan Jizzax viloyati rastrlari yigʻildi; bazaga yuklash amalga oshirildi.",
+        "NDVI, NDMI, VCI, VHI, SPI indekslarini avtomatik hisoblash, kompleks qurgʻoqchilik indeksi (CDI) va qurgʻoqchilik bosqichlarini tasniflash ishlab chiqildi.",
+        "NDVI’ni 15, 30, 45 va 60 kunga prognozlovchi 4 ta model tayyorlandi.",
+        "Backend ishlab chiqildi, modellar integratsiya qilindi, tahliliy xaritalar va vizualizatsiyalar tayyorlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/escato-2.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/escato-1.jpg",
+          "caption": "Jizzax viloyati uchun NDVI prognozi va baholash natijalari"
+        },
+        {
+          "image": "shots/ai/escato-2.jpg",
+          "caption": "Qurgʻoqchilik monitoringi platformasida hududlar xaritasi"
+        },
+        {
+          "image": "shots/ai/escato-3.jpg",
+          "caption": "Qurgʻoqchilik monitoringi natijalarining batafsil xaritasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "AI uchun masʼul"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (dataset va NDVI modellari)"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Hamijrochi (Backend va integratsiya)"
+        }
+      ]
+    },
+    {
+      "id": "ai-greenhouse",
+      "kind": "ai",
+      "title": "Issiqxonalarni aniqlash",
+      "description": "Sunʼiy yoʻldosh tasvirlari asosida issiqxonalarni avtomatik aniqlash va xaritalash.",
+      "features": [
+        "11 ta viloyat boʻyicha 0,5 m tasvirlardan dataset tayyorlandi (32 mingga yaqin oʻquv va 3,5 ming tekshiruv tayli).",
+        "Issiqxonalarni avtomatik aniqlash modeli oʻqitildi, konturlarni aniqlashtirish va ajratish uchun postprotsessing ishlab chiqildi.",
+        "Statistika va eksportga ega “Issiqxonalar” veb-platformasi hamda tahlilchilar uchun natijalarni tekshirish va tuzatish dasturi ishlab chiqildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/greenhouse-3.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/greenhouse-1.jpg",
+          "caption": "Model aniqlagan issiqxonalar konturlari"
+        },
+        {
+          "image": "shots/ai/greenhouse-2.jpg",
+          "caption": "Zich joylashgan issiqxonalarni alohida segmentatsiya qilish natijasi"
+        },
+        {
+          "image": "shots/ai/greenhouse-3.jpg",
+          "caption": "Issiqxonalar monitoringi platformasining 2026-yilgi natijalari"
+        }
+      ],
+      "people": [
+        {
+          "name": "Nusratullayev Sanjarbek Ziyodullayevich",
+          "position": "Stajer",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-garbage",
+      "kind": "ai",
+      "title": "Chiqindilarni aniqlash (Garbage Segmentation)",
+      "description": "Sunʼiy yoʻldosh tasvirlari asosida chiqindi toʻplangan joylarni aniqlash va xaritalash.",
+      "features": [
+        "Maxar 0,5 m tasvirlari va 2022–2026-yillarda belgilangan 2 700 dan ortiq obyekt asosida dataset tayyorlandi.",
+        "SWDet modeli oʻqitildi, yaqin obyektlarni filtrlash va birlashtirish bilan postprotsessing amalga oshirildi.",
+        "“Chiqindilar” veb-platformasi hamda oddiy chegara va 25 m bufer bilan SHP konturlarni eksport qilish dasturi ishlab chiqildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/garbage-4.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/garbage-1.jpg",
+          "caption": "Model aniqlagan yirik chiqindi hududining konturlari"
+        },
+        {
+          "image": "shots/ai/garbage-2.jpg",
+          "caption": "Qorakoʻl tumanida ekspert va model konturlarini taqqoslash"
+        },
+        {
+          "image": "shots/ai/garbage-3.jpg",
+          "caption": "Peshku tumanida model aniqlagan chiqindi toʻplanish joyi"
+        },
+        {
+          "image": "shots/ai/garbage-4.jpg",
+          "caption": "Chiqindilar monitoringi platformasining 2026-yilgi natijalari"
+        }
+      ],
+      "people": [
+        {
+          "name": "Nusratullayev Sanjarbek Ziyodullayevich",
+          "position": "Stajer",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-building",
+      "kind": "ai",
+      "title": "Binolarni aniqlash (Building / Roof Segmentation)",
+      "description": "Sunʼiy yoʻldosh tasvirlari asosida binolarni avtomatik aniqlash va ularning tomlari konturlarini ajratish.",
+      "features": [
+        "Surxondaryo viloyati uchun 30 mingdan ortiq tomdan iborat dataset yigʻildi, U-Net++ (EfficientNet-B4) modeli qoʻshimcha oʻqitildi.",
+        "Qoʻshni binolarni ajratish va toʻgʻri burchakli konturlar hosil qilish uchun postprotsessing ishlab chiqildi; “Binolar” veb-platformasi yaratildi.",
+        "Toshkentning 0,3 m tasvirlari uchun binolarni segmentatsiya qiluvchi alohida model natijalari olindi (mIoU 0,69)."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/building-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/building-1.jpg",
+          "caption": "Toshkent shahrining 0,3 m tasvirida binolarni segmentatsiya qilish natijasi"
+        },
+        {
+          "image": "shots/ai/building-2.jpg",
+          "caption": "Sunʼiy yoʻldosh tasvirida model aniqlagan bino tomlari"
+        },
+        {
+          "image": "shots/ai/building-3.jpg",
+          "caption": "Binolar tomlarini segmentatsiya qilish natijasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi (Building Detection)"
+        },
+        {
+          "name": "Nusratullayev Sanjarbek Ziyodullayevich",
+          "position": "Stajer",
+          "role": "AI",
+          "photo": "",
+          "work": "Ijrochi (Roof Segmentation)"
+        }
+      ]
+    },
+    {
+      "id": "ai-assistant",
+      "kind": "ai",
+      "title": "SGM geoportali uchun AI assistent",
+      "description": "SGM geoaxborot bazasiga tabiiy tilda soʻrov berish va natijalarni taqdim etish uchun AI assistent ishlab chiqish.",
+      "features": [
+        "PostGIS bazasi shakllantirildi, lokal modellar va SQL generatsiya qilish usullari taqqoslandi; lokal Qwen3.8-27B tanlandi.",
+        "Faqat oʻqish uchun soʻrovlar, SQL tekshiruvi, natijalarni jadval, diagramma va xaritada koʻrsatish, Excel, CSV, GeoJSON va Word formatlariga eksport amalga oshirildi.",
+        "Oʻzbek, rus va ingliz tillaridagi 450 ta savolda ichki sinov oʻtkazildi; qoʻshimcha ravishda Qwen3.5-9B ~3 ming namunada oʻqitildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/assistant-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/assistant-1.jpg",
+          "caption": "SGM geoportalida AI assistentning xarita va statistika interfeysi"
+        },
+        {
+          "image": "shots/ai/assistant-2.jpg",
+          "caption": "AI assistent orqali tabiiy tilda maʼlumot soʻrash interfeysi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor va hamijrochi"
+        },
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (modelni sinash)"
+        }
+      ]
+    },
+    {
+      "id": "ai-military",
+      "kind": "ai",
+      "title": "Harbiy loyiha",
+      "description": "Harbiy loyiha doirasida tasvirlar va obyektlarni avtomatlashtirilgan tahlil qilishda sunʼiy intellektni qoʻllash.",
+      "features": [
+        "Tasvirlarni tahlil qilish modellarini oʻqitish uchun maʼlumotlar toʻplamlari tayyorlandi va belgilandi.",
+        "Obyektlarni aniqlash, segmentatsiya va tasniflash modellari oʻqitildi, sinov natijalari olindi.",
+        "React’ga koʻchirilgan saytning demo versiyasi ishlab chiqildi va pilot loyihaning dastlabki MVP’si tayyorlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/military-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/military-1.jpg",
+          "caption": "Hududni sektorlarga ajratish modelining natijasi"
+        },
+        {
+          "image": "shots/ai/military-2.jpg",
+          "caption": "Demo veb-saytda obyektlarni aniqlash natijalari"
+        },
+        {
+          "image": "shots/ai/military-3.jpg",
+          "caption": "Demo veb-saytning xarita interfeysi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        },
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi"
+        },
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Mentor"
+        },
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Hamijrochi"
+        },
+        {
+          "name": "Raxmonov Ilhomjon Farxodjon oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        }
+      ]
+    },
+    {
+      "id": "ai-coast",
+      "kind": "ai",
+      "title": "Qirgʻoq chizigʻi monitoringi (Maldiv orollari)",
+      "description": "Sunʼiy yoʻldosh maʼlumotlari asosida qirgʻoq chizigʻini monitoring qilish va orollar qirgʻoqlaridagi oʻzgarishlarni oʻrganish.",
+      "features": [
+        "CoastSat va CoastSeg, optik va radar maʼlumotlari oʻrganildi; ResNet + U-Net, DeepLabV3+ va SegFormer sinab koʻrildi.",
+        "Maafushi oroli uchun 368 ta tasvir yigʻildi, ulardan 85 tasi tahlil uchun yaroqli.",
+        "Qirgʻoq chizigʻini ajratishda xatolik MNDWI boʻyicha taxminan 6 m dan oʻqitilgan SegFormer modeli bilan 4 m gacha kamaydi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/coast-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/coast-1.jpg",
+          "caption": "Kandoodhoo orolida qirgʻoq chizigʻini aniqlash natijasi"
+        },
+        {
+          "image": "shots/ai/coast-2.jpg",
+          "caption": "Maamendhoo orolida qirgʻoq chizigʻini aniqlash natijasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Nigmatov Sardor Nusratjon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqot ishtirokchisi"
+        },
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqot ishtirokchisi"
+        }
+      ]
+    },
+    {
+      "id": "ai-elnino",
+      "kind": "ai",
+      "title": "El Niño Monitoring (Peru)",
+      "description": "Perudagi El Niño bilan bogʻliq tabiiy hodisalar va ofatlarni monitoring qilishda masofadan zondlashni qoʻllashni oʻrganish.",
+      "features": [
+        "Perudagi El Niño bilan bogʻliq tabiiy ofatlarni masofadan monitoring qilish usullarini oʻrganish boshlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqotning asosiy ishtirokchisi"
+        }
+      ]
+    },
+    {
+      "id": "ai-knowledge",
+      "kind": "ai",
+      "title": "Knowledge Bank & AI Agent",
+      "description": "Ichki maʼlumotlarni qidirish va qayta ishlash uchun korporativ bilimlar bazasi va AI assistent yaratish.",
+      "features": [
+        "Ichki maʼlumotlar bilan ishlash uchun AI assistentli korporativ bilimlar bazasini oʻrganish boshlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqotning asosiy ishtirokchisi"
+        }
+      ]
+    },
+    {
+      "id": "ai-dronepeople",
+      "kind": "ai",
+      "title": "Dron tasvirlaridan odamlarni avtomatik olib tashlash",
+      "description": "Dronlardan olingan kadrlardan odamlar tasvirini avtomatik olib tashlashni oʻrganish.",
+      "features": [
+        "Dron kadrlaridagi odamlar tasvirini avtomatik aniqlash va olib tashlash boʻyicha tadqiqot oʻtkazildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/dronepeople-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/dronepeople-1.jpg",
+          "caption": "Dron tasvirlaridan odamlarni avtomatik olib tashlash natijasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Tadqiqotning asosiy ishtirokchisi"
+        }
+      ]
+    },
+    {
+      "id": "ai-rasterdl",
+      "kind": "ai",
+      "title": "Multi Raster Downloader",
+      "description": "PlanetScope va Sentinel-2 sunʼiy yoʻldosh tasvirlarini hudud, sanalar va spektral kanallar boʻyicha yuklashni avtomatlashtirish.",
+      "features": [
+        "PlanetScope va Sentinel-2 tasvirlarini hudud, sanalar, sunʼiy yoʻldosh maʼlumotlari va spektral kanallar boʻyicha avtomatik yuklash prototipi ishlab chiqildi.",
+        "Yuklash jarayonini kuzatish va takroriy yuklashlarni tekshirish amalga oshirildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/rasterdl-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/rasterdl-1.jpg",
+          "caption": "Sunʼiy yoʻldosh tasvirlarini yuklash uchun hudud va parametrlarni tanlash"
+        },
+        {
+          "image": "shots/ai/rasterdl-2.jpg",
+          "caption": "Tasvirlarni avtomatik yuklash jarayonini kuzatish oynasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-reviewtool",
+      "kind": "ai",
+      "title": "Review Tool",
+      "description": "AI modellari natijalarini tekshirish va tuzatish uchun veb-vosita; tuzatishlar keyingi oʻqitishda ishlatiladi.",
+      "features": [
+        "Modellar aniqlagan konturlarni koʻrish, tekshirish va tuzatish uchun interaktiv veb-xarita ishlab chiqildi.",
+        "Oʻtkazib yuborilgan obyektlarni chizib qoʻshish, soxta aniqlashlarni belgilash, ishonchlilik boʻyicha filtrlash, statistika, avtosaqlash hamda tayl va SHP eksporti amalga oshirildi.",
+        "Tuzatilgan natijalar modellarni qoʻshimcha oʻqitishda ishlatiladi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/reviewtool-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/reviewtool-1.jpg",
+          "caption": "AI modeli natijalarini tekshirish va tuzatish veb-xaritasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Axmadjanova Gulruxsor Murodjan qizi",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-talentlens",
+      "kind": "ai",
+      "title": "Talent Lens",
+      "description": "Sunʼiy intellekt yordamida rezyumelarni avtomatlashtirilgan tahlil qilish va ulardan maʼlumot ajratib olish.",
+      "features": [
+        "OpenAI API’dan foydalanib rezyumelarni tahlil qilish vositasi ishlab chiqildi.",
+        "Tahlil natijalarini koʻrsatish amalga oshirildi, natijalarning GPT versiyasiga bogʻliqligi tekshirildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/talentlens-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/talentlens-1.jpg",
+          "caption": "Rezume maʼlumotlarini AI yordamida tahlil qilish interfeysi"
+        },
+        {
+          "image": "shots/ai/talentlens-2.jpg",
+          "caption": "Rezume tahlilining natijasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-augtester",
+      "kind": "ai",
+      "title": "AugTester",
+      "description": "AI modellarini oʻqitish uchun maʼlumotlar augmentatsiyalarini tanlash va sinash vositasi.",
+      "features": [
+        "Albumentations, imgaug va Ultralytics augmentatsiyalarini sinash vositasi yaratildi.",
+        "Augmentatsiyalarni tanlash va sozlash, natijalarni vizual tekshirish va tayyor kodni olish amalga oshirildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/augtester-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/augtester-1.jpg",
+          "caption": "Augmentatsiya parametrlarini tanlash va tasvir natijalarini koʻrish"
+        },
+        {
+          "image": "shots/ai/augtester-2.jpg",
+          "caption": "Tasvirga augmentatsiya qoʻllash namunasi"
+        },
+        {
+          "image": "shots/ai/augtester-3.jpg",
+          "caption": "Augmentatsiyadan keyingi yakuniy tasvir"
+        }
+      ],
+      "people": [
+        {
+          "name": "Gʻaybullayev Ravshanbek Mumdulla oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-spacebuzz",
+      "kind": "ai",
+      "title": "SpaceBuzz",
+      "description": "Texnik topshiriqning AI boʻlimini tayyorlash.",
+      "features": [
+        "Loyiha jamoasiga texnik topshiriqning sunʼiy intellektga bagʻishlangan boʻlimini tayyorlashda yordam berildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Soliyev Bobur Iskandar oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Yordam (texnik topshiriqning AI boʻlimi)"
+        }
+      ]
+    },
+    {
+      "id": "ai-solarroof",
+      "kind": "ai",
+      "title": "Solar Roof",
+      "description": "Quyosh panellarini joylashtirish uchun bino tomlarining salohiyatini baholash hamda tegishli tahlil va xaritalarni tayyorlash.",
+      "features": [
+        "Buyurtmachi bilan talablar kelishildi va texnik topshiriq takomillashtirildi; tahliliy xaritalar va taqdimot materiallari tayyorlandi.",
+        "Backend va platformaning demo versiyasi ishlab chiqildi, serverga joylashtirildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/solarroof-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/solarroof-1.jpg",
+          "caption": "Solar Roof demo platformasida binolar tomlarining xaritadagi koʻrinishi"
+        },
+        {
+          "image": "shots/ai/solarroof-2.jpg",
+          "caption": "Quyosh panellari uchun tom maydonlarini baholash interfeysi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mahmudxoʻjayev Farhod Furqatovich",
+          "position": "Sunʼiy intellekt va dasturlash departamenti boshligʻi",
+          "role": "Rahbariyat",
+          "photo": "",
+          "work": "Sunʼiy intellekt va dasturlash departamenti boshligʻi"
+        },
+        {
+          "name": "Kan Konstantin Vladislavovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "AI",
+          "photo": "",
+          "work": "Ijrochi (talablar va texnik topshiriqni muvofiqlashtirish)"
+        },
+        {
+          "name": "Yoqubov Komronbek Ilxom oʻgʻli",
+          "position": "UI/UX dizayner",
+          "role": "UI/UX dizayn",
+          "photo": "",
+          "work": "UI/UX dizayner (ishchi guruh)"
+        },
+        {
+          "name": "Rajabov Timur Abdukarimovich",
+          "position": "1-toifali mutaxassis",
+          "role": "Backend",
+          "photo": "",
+          "work": "Ijrochi (Backend va demo)"
+        }
       ]
     }
   ],
