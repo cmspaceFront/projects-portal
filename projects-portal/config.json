@@ -1,5 +1,5 @@
 {
-  "dataVersion": 34,
+  "dataVersion": 36,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
   "rootsLabel": "Tizimlar",
@@ -2404,13 +2404,6 @@
           "role": "Backend",
           "photo": "",
           "work": "Backend dasturchi"
-        },
-        {
-          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
-          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
-          "role": "Frontend",
-          "photo": "",
-          "work": "Frontend dasturchi"
         }
       ]
     },
@@ -2478,13 +2471,6 @@
           "work": "Backend dasturchi"
         },
         {
-          "name": "Xafizov Xalim Salimovich",
-          "position": "1-toifali mutaxassis",
-          "role": "Backend",
-          "photo": "",
-          "work": "Backend dasturchi"
-        },
-        {
           "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
           "position": "Backend dasturchi",
           "role": "Backend",
@@ -2494,13 +2480,6 @@
         {
           "name": "Naymanova Xadichabegim Shadiyar qizi",
           "position": "Bosh mutaxassis",
-          "role": "Frontend",
-          "photo": "",
-          "work": "Frontend dasturchi"
-        },
-        {
-          "name": "Rustamov Firdavs Shuxrat oʻgʻli",
-          "position": "1-toifali mutaxassis",
           "role": "Frontend",
           "photo": "",
           "work": "Frontend dasturchi"
@@ -2666,13 +2645,6 @@
           "role": "Backend",
           "photo": "",
           "work": "Hamijrochi (Backend)"
-        },
-        {
-          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
-          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
-          "role": "Frontend",
-          "photo": "",
-          "work": "Frontend dasturchi"
         }
       ]
     },
