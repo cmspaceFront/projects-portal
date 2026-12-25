@@ -1,5 +1,5 @@
 {
-  "dataVersion": 27,
+  "dataVersion": 34,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
   "rootsLabel": "Tizimlar",
@@ -29,7 +29,8 @@
       "id": "sgm",
       "title": "SGM",
       "subtitle": "Space Government Monitoring",
-      "accent": "#b79cf0"
+      "accent": "#b79cf0",
+      "notSystem": true
     },
     {
       "id": "database",
@@ -112,7 +113,22 @@
       "accent": "#6fb6ff",
       "itemsLabel": "AI loyihalari soni",
       "itemsText": "AI loyihasi",
-      "featuresLabel": "Bajarilgan ishlar"
+      "featuresLabel": "Bajarilgan ishlar",
+      "notSystem": true
+    },
+    {
+      "id": "integration",
+      "title": "Integratsiya",
+      "subtitle": "Tizimlar integratsiyasi",
+      "accent": "#5fd39a",
+      "links": true,
+      "itemsLabel": "Integratsiya qilingan loyihalar soni",
+      "itemsText": "integratsiya qilingan loyiha",
+      "subLabel": "Masʼul idoralar va tizimlar",
+      "subText": "masʼul idora / tizim",
+      "peopleLabel": "Masʼul xodimlar",
+      "noteTitle": "SGM platformasining subplatformalari hamda axborot tizimlari bilan integratsiyalashuvi toʻgʻrisida maʼlumot",
+      "description": "2026-yil 20-oktabr holatiga koʻra. Maqsad: SGM platformasidagi amalda faoliyat yuritayotgan subplatformalarning toʻliq roʻyxatini aniqlash, shuningdek, maʼlumotlar almashinuvining ishlash holati va toʻliqligini tasdiqlash. SGM subplatformalari reyestri: tayyorlik darajasidan qatʼi nazar, mavjud barcha subplatformalar kiritiladi. Ularning nomlari foydalanuvchi interfeysi va texnik hujjatlarda qanday koʻrsatilgan boʻlsa, shu tarzda yoziladi."
     }
   ],
   "staff": [
@@ -4098,8 +4114,554 @@
           "work": "Ijrochi (Backend va demo)"
         }
       ]
+    },
+    {
+      "id": "int-land",
+      "title": "Space Land Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "land",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Yer munosabatlari sohasida yer uchastkalarining oʻzboshimchalik bilan egallab olinishi hamda oʻzboshimchalik bilan egallab olingan yer uchastkalarida bino va inshootlar qurilishini aniqlash.",
+      "people": [
+        {
+          "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Qoyirov Mirzohid Moʻmin oʻgʻli",
+          "position": "Yetakchi mutaxassis (Project manager)",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-land-yerelektron",
+      "title": "Yerelektron AAT",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Kadastr agentligi",
+      "date": "2026-yil iyun",
+      "status": "active",
+      "system": "«Yerelektron» AAT"
+    },
+    {
+      "id": "int-land-uzkad",
+      "title": "UzKAD",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Kadastr agentligi",
+      "date": "2026-yil aprel",
+      "status": "active",
+      "system": "«UzKAD» tizimi"
+    },
+    {
+      "id": "int-land-eyer",
+      "title": "E-Yer nazorat",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Kadastr agentligi",
+      "date": "2026-yil iyun",
+      "status": "active",
+      "system": "«E-Yer nazorat» avtomatlashtirilgan axborot tizimi"
+    },
+    {
+      "id": "int-land-shaffof",
+      "title": "Shaffof Qurilish AT",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Qurilish va uy-joy kommunal xoʻjaligi vazirligi",
+      "date": "2025-yil noyabr",
+      "status": "active",
+      "system": "Shaffof Qurilish AT"
+    },
+    {
+      "id": "int-land-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil dekabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-land-eauksion",
+      "title": "E-auksion",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Davlat aktivlarini boshqarish agentligi",
+      "date": "2025-yil dekabr",
+      "status": "inactive",
+      "system": "«E-auksion» platformasi"
+    },
+    {
+      "id": "int-land-urganch",
+      "title": "Urganch shahar hokimligi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Urganch shahar hokimligi",
+      "date": "2025-yil dekabr",
+      "status": "inactive"
+    },
+    {
+      "id": "int-land-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-land",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
+    },
+    {
+      "id": "int-water",
+      "title": "Space Water Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "water",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Qishloq xoʻjaligi ekin yerlarida suv isteʼmoli hajmlarini aniqlash.",
+      "people": [
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Majidiy Mirislom Mirzaxid oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-water-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-water",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil dekabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-water-suvhisobi",
+      "title": "Suv Hisobi AT",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-water",
+      "org": "Suv xoʻjaligi vazirligi",
+      "date": "2025-yil dekabr",
+      "status": "active",
+      "system": "Suv Hisobi AT"
+    },
+    {
+      "id": "int-water-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-water",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
+    },
+    {
+      "id": "int-geo",
+      "title": "Space Geo Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "geo",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Yer qaʼridan oʻzboshimchalik bilan foydalanish, foydali qazilmalar joylashgan maydonlardan asossiz ravishda va boshqa maqsadlarda foydalanish holatlarini aniqlash.",
+      "people": [
+        {
+          "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Majidiy Mirislom Mirzaxid oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-geo-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-geo",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil oktabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-geo-ijqkd",
+      "title": "Bosh prokuratura departamenti",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-geo",
+      "org": "Bosh prokuratura huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti",
+      "date": "2026-yil fevral",
+      "status": "active"
+    },
+    {
+      "id": "int-geo-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-geo",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
+    },
+    {
+      "id": "int-siltation",
+      "title": "Space Siltation Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "siltation",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Suv omborlarining loyqa oqiziqlar bilan toʻlib borish dinamikasini monitoring qilish.",
+      "people": [
+        {
+          "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Majidiy Mirislom Mirzaxid oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-siltation-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-siltation",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil oktabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-siltation-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-siltation",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
+    },
+    {
+      "id": "int-agro",
+      "title": "Space Agro Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "agro",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Qishloq xoʻjaligi ekin yerlaridan foydalanishning joriy holati (boshqa maqsadlarda), ekinlarning turlari (asosan paxta, bugʻdoy, shuningdek, sunʼiy intellekt imkoniyatlariga koʻra boshqa ekin turlari) hamda haqiqatda ekilgan ekin maydonlarini aniqlash.",
+      "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Muhandis-dasturchi",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Majidiy Mirislom Mirzaxid oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-agro-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-agro",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil oktabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-agro-agroportal",
+      "title": "Agroportal",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-agro",
+      "org": "Qishloq xoʻjaligi vazirligi",
+      "date": "2026-yil oktabr",
+      "status": "active",
+      "system": "«Raqamli qishloq xoʻjaligi» yagona integratsion platformasi (Agroportal)"
+    },
+    {
+      "id": "int-agro-soliq",
+      "title": "Tashqi manbaa AT",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-agro",
+      "org": "Soliq qoʻmitasi",
+      "date": "2026-yil yanvar",
+      "status": "active",
+      "system": "Tashqi manbaa AT"
+    },
+    {
+      "id": "int-agro-siat",
+      "title": "SIAT",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-agro",
+      "org": "Milliy statistika qoʻmitasi",
+      "date": "2026-yil yanvar",
+      "status": "inactive",
+      "system": "SIAT — statistika integrallashgan axborot tizimi"
+    },
+    {
+      "id": "int-agro-uzex",
+      "title": "UzEx birjasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-agro",
+      "org": "UzEx birjasi",
+      "date": "2025-yil aprel",
+      "status": "inactive"
+    },
+    {
+      "id": "int-agro-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-agro",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
+    },
+    {
+      "id": "int-forest",
+      "title": "Space Forest Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "forest",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Oʻrmon bilan qoplangan maydonlarning chegaralarini belgilash.",
+      "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Muhandis-dasturchi",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Majidiy Mirislom Mirzaxid oʻgʻli",
+          "position": "Bosh mutaxassis (Project manager)",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-forest-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-forest",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil oktabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-forest-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-forest",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
+    },
+    {
+      "id": "int-eco",
+      "title": "Space Eco Monitoring",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "platform": "eco",
+      "noteTitle": "Platformaning maqsadi va asosiy vazifasi",
+      "description": "Mavjud chiqindilarni saqlash joylarida belgilangan hududdan tashqariga chiqish holatlarini, yangi paydo boʻlgan noqonuniy chiqindi zonalarini aniqlash.",
+      "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Muhandis-dasturchi",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Sultonbekov Isabek Sarvarbek oʻgʻli",
+          "position": "1-toifali mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Axmedov Shahzod Murodovich",
+          "position": "Yetakchi mutaxassis",
+          "role": "Masʼul xodim",
+          "photo": ""
+        },
+        {
+          "name": "Majidiy Mirislom Mirzaxid oʻgʻli",
+          "position": "Bosh mutaxassis (Project manager)",
+          "role": "Masʼul xodim",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "int-eco-rtv",
+      "title": "Raqamli Oʻzbekiston portali",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-eco",
+      "org": "Raqamli texnologiyalar vazirligi (RTV)",
+      "date": "2025-yil oktabr",
+      "status": "active",
+      "system": "«Raqamli Oʻzbekiston Portali»"
+    },
+    {
+      "id": "int-eco-hisob",
+      "title": "Hisob palatasi",
+      "kind": "integration",
+      "roots": [
+        "integration"
+      ],
+      "parent": "int-eco",
+      "org": "Oʻzbekiston Respublikasi Hisob palatasi",
+      "date": "2026-yil noyabr–dekabr",
+      "status": "planned"
     }
   ],
   "tablesLabel": "Jadvallar va qatlamlar",
-  "tableUnit": "jadval"
+  "tableUnit": "jadval",
+  "integrationsLabel": "Integratsiya (masʼul idoralar)"
 }
