@@ -1,5 +1,5 @@
 {
-  "dataVersion": 41,
+  "dataVersion": 43,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
   "rootsLabel": "Tizimlar",
@@ -2411,7 +2411,7 @@
     {
       "id": "ai-lep",
       "kind": "ai",
-      "title": "Elektr uzatish tarmoqlari (LEP)",
+      "title": "Elektr uzatish tarmoqlari",
       "description": "Elektr uzatish liniyalarini monitoring qilish loyihasi energetiklarga dron suratlari asosida tayanchlar va izolyatorlarni tekshirishda yordam beradi. Oddiy va termal tasvirlar batafsil koʻrikdan oʻtkaziladigan uskunalarni tanlashda bir-birini toʻldiradi.",
       "featuresIntro": "Elektr tarmoqlarini tekshirish uchun uch turdagi material tayyorlandi.",
       "features": [
@@ -2814,7 +2814,7 @@
     {
       "id": "ai-solar",
       "kind": "ai",
-      "title": "Quyosh panellari (Solar Panel)",
+      "title": "Quyosh panellari",
       "description": "Loyiha quyosh qurilmalarini hisobga olish va quyosh energetikasini rivojlantirish uchun maydonlarni tanlashga bagʻishlangan. Mutaxassislar tasvirlar boʻyicha tomlardagi panellarni topishi, hudud tahlili natijalari asosida esa elektr stansiyalari uchun maydonlarni koʻrib chiqishi mumkin.",
       "featuresIntro": "Ish ikki yoʻnalishda olib borildi.",
       "features": [
@@ -2944,7 +2944,7 @@
     {
       "id": "ai-railway",
       "kind": "ai",
-      "title": "Temir yoʻl (Railway)",
+      "title": "Temir yoʻl",
       "description": "Railway — dron suratlari asosida temir yoʻllarni tekshirish loyihasi. U yoʻl xizmatlariga yoʻlning alohida elementlarini oʻrganish va batafsil koʻrik uchun uchastkalarni tanlashda yordam beradi.",
       "featuresIntro": "Aniqlash modellari ishlab chiqildi va temir yoʻlning uch oʻlchamli tasviri tayyorlandi.",
       "features": [
@@ -3050,7 +3050,7 @@
     {
       "id": "ai-road",
       "kind": "ai",
-      "title": "Avtoyoʻl (Road Monitoring)",
+      "title": "Avtoyoʻl",
       "description": "Road Monitoring — aerofotosuratlar va lazerli suratga olish maʼlumotlari asosida avtomobil yoʻllarini tekshirish loyihasi. U yoʻl xizmatlariga uchastkalar holatini solishtirish va taʼmirlash navbatini belgilashda yordam beradi.",
       "featuresIntro": "100 km yoʻlda sinov oʻtkazildi. Sinovdan oʻtgan uchastkada yoriqlarni aniqlash aniqligi 80% dan oshdi.",
       "features": [
@@ -3223,7 +3223,7 @@
     {
       "id": "ai-onboard",
       "kind": "ai",
-      "title": "Qishloq xoʻjaligi (On-Board AI)",
+      "title": "Qishloq xoʻjaligi",
       "description": "On-Board AI — sunʼiy yoʻldosh tasvirlari boʻyicha dala chegaralari va qishloq xoʻjaligi ekinlari turlarini aniqlash loyihasi. Bu maʼlumotlar mutaxassislarga qayerda qanday ekin yetishtirilayotganini koʻrishda yordam beradi va ekinlarni kuzatish uchun asos boʻlib xizmat qiladi.",
       "featuresIntro": "13 ta hudud boʻyicha PlanetScope sunʼiy yoʻldosh tasvirlari tayyorlandi va ularda ekinlarni aniqlash tekshirildi.",
       "features": [
@@ -3292,7 +3292,7 @@
     {
       "id": "ai-minerals",
       "kind": "ai",
-      "title": "Foydali qazilmalar atlasi (Non-Metallic Minerals Detection)",
+      "title": "Foydali qazilmalar atlasi",
       "description": "Noruda foydali qazilmalar atlasi sunʼiy yoʻldosh orqali qidiruv natijalari va reyestr maʼlumotlarini birlashtiradi. U geologlarga qazib olish belgilarini qayerda tekshirish va yangi konlar boʻyicha qaysi hududlarni oʻrganish kerakligini hal qilishda yordam beradi.",
       "featuresIntro": "Respublika xaritasi va Navoiy viloyati uchun interaktiv atlasning birinchi versiyasi tayyorlandi.",
       "features": [
@@ -3337,7 +3337,7 @@
     {
       "id": "ai-xgboost",
       "kind": "ai",
-      "title": "Paxta hosildorligini bashorat qilish (XGBoost)",
+      "title": "Paxta hosildorligini bashorat qilish",
       "description": "Loyiha alohida dalalar boʻyicha paxta hosildorligi prognozini beradi. Prognozlar xaritasi agronomlarga terim boshlanishidan oldin turli uchastkalarda kutilayotgan hosildorlikni solishtirishda yordam beradi.",
       "featuresIntro": "Prognoz modellari va natijalarni koʻrish uchun xaritali interfeys tayyorlandi.",
       "features": [
@@ -3379,7 +3379,7 @@
     {
       "id": "ai-yieldcalc",
       "kind": "ai",
-      "title": "Paxta hosildorligini hisoblash (YieldCalculation)",
+      "title": "Paxta hosildorligini hisoblash",
       "description": "YieldCalculation — sunʼiy yoʻldosh maʼlumotlari asosida paxta hosildorligini hisoblash dasturi. Mutaxassis dala boʻyicha oʻrtacha bahoni ham, dala chegaralari ichidagi farqlar koʻrinadigan xaritani ham oladi.",
       "featuresIntro": "Hosildorlikni hisoblashning amaldagi metodikasi avtomatlashtirildi va uning takrorlanuvchanligi tekshirildi.",
       "features": [
@@ -3446,7 +3446,7 @@
     {
       "id": "ai-parcel",
       "kind": "ai",
-      "title": "Dala konturlarini aniqlash (Parcel Segmentation)",
+      "title": "Dala konturlarini aniqlash",
       "description": "Parcel Segmentation — sunʼiy yoʻldosh tasvirlari boʻyicha dala chegaralarini avtomatik ajratish vositasi. Tahlilchi tekshirish uchun konturlarni oladi va qishloq xoʻjaligi xaritalarini tuzishda qoʻlda chizish hajmini qisqartirishi mumkin.",
       "featuresIntro": "Model dala chegaralarini ajratishga oʻqitildi va tahlilchilar uchun desktop ilova ishlab chiqildi.",
       "features": [
@@ -3582,7 +3582,7 @@
     {
       "id": "ai-garbage",
       "kind": "ai",
-      "title": "Chiqindilarni aniqlash (Garbage Segmentation)",
+      "title": "Chiqindilarni aniqlash",
       "description": "“Chiqindilar” — sunʼiy yoʻldosh tasvirlari boʻyicha chiqindi toʻplanishi mumkin boʻlgan joylarni qidirish platformasi. Ekologiya xizmatlari topilgan uchastkalar xaritasidan sayyor tekshiruvlarni tayyorlashda foydalanishi mumkin.",
       "featuresIntro": "Model 2022–2026-yillar materiallarida oʻqitildi; ularda mutaxassislar 2 700 dan ortiq obyektni belgilagan.",
       "features": [
@@ -3625,7 +3625,7 @@
     {
       "id": "ai-building",
       "kind": "ai",
-      "title": "Binolarni aniqlash (Building / Roof Segmentation)",
+      "title": "Binolarni aniqlash",
       "description": "“Binolar” — tom konturlari boʻyicha qurilishni xaritalash loyihasi. U mutaxassislarga binolar sonini va qurilish maydonini, jumladan qoʻshni imoratlar bir-biriga tutash joylashgan mahallalarda ham baholashda yordam beradi.",
       "featuresIntro": "Surxondaryo viloyati uchun 30 mingdan ortiq tom namunalari yigʻildi va model tasvirlardagi binolarni aniqlashga oʻqitildi.",
       "features": [
@@ -4147,7 +4147,7 @@
     {
       "id": "ai-vessel",
       "kind": "ai",
-      "title": "Kemalarni aniqlash (Vessel Tracking)",
+      "title": "Kemalarni aniqlash",
       "description": "Vessel Tracking — Fors koʻrfazi, Ummon koʻrfazi va Hurmuz boʻgʻozidagi kemalarni radar (SAR) sunʼiy yoʻldosh suratlari orqali qidirish portali. U tahlilchilarga suratdagi kemalarni AIS signallari bilan solishtirishda va signal uzatmayotgan kemalarni topishda yordam beradi.",
       "featuresIntro": "Portal ishga tushirildi va buyurtmachiga koʻrsatildi.",
       "features": [
@@ -4182,7 +4182,7 @@
     {
       "id": "ai-oilspill",
       "kind": "ai",
-      "title": "Neft toʻkilishini aniqlash (Oil Spill Detection)",
+      "title": "Neft toʻkilishini aniqlash",
       "description": "Oil Spill Detection — Fors koʻrfazida dengizga toʻkilgan neft dogʻlarini radar sunʼiy yoʻldosh suratlari orqali qidirish loyihasi. U mutaxassislarga neftga oʻxshash dogʻlarni topishda va ularni yaqin atrofdagi kemalar bilan bogʻlashda yordam beradi.",
       "featuresIntro": "Suratni qayta ishlashning toʻliq sikli ishlab chiqildi: qora dogʻlarni qidirishdan PDF hisobot va GAT fayllarigacha. Modelni tekshirish davom etmoqda, tizim amaliy foydalanishga hali tayyor emas.",
       "features": [
@@ -4277,7 +4277,7 @@
     {
       "id": "ai-plasticgh",
       "kind": "ai",
-      "title": "Plyonkali issiqxonalarni aniqlash (PlanetScope)",
+      "title": "Plyonkali issiqxonalarni aniqlash",
       "description": "PlanetScope sunʼiy yoʻldosh suratlari asosida plyonkali issiqxonalarni aniqlash loyihasi. Xarita mutaxassislarga qishloq xoʻjaligi yerlarining qayerida plyonka qoplamalari ishlatilayotganini koʻrishda yordam beradi.",
       "featuresIntro": "Suratda plyonka qoplamalarini avtomatik ajratadigan metodika va ArcGIS uchun dastur ishlab chiqildi.",
       "features": [
@@ -4301,7 +4301,7 @@
     {
       "id": "ai-flood",
       "kind": "ai",
-      "title": "Toshqin va sel xavfini baholash (Flood Susceptibility Mapper)",
+      "title": "Toshqin va sel xavfini baholash",
       "description": "Hududlarning toshqin va selga moyillik darajasini baholash loyihasi. Xaritalar mutaxassislarga qaysi uchastkalar eng zaif ekanini va himoya choralari birinchi navbatda qayerda kerakligini aniqlashda yordam beradi.",
       "featuresIntro": "Soʻx, Yakkabogʻ va Zarbdor tumanlari uchun toshqin va selga moyillik xaritalari tuzildi. Zomin suv ayirgʻichi boʻyicha ish boshlandi.",
       "features": [
