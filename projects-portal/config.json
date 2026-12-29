@@ -1,5 +1,5 @@
 {
-  "dataVersion": 40,
+  "dataVersion": 41,
   "title": "Loyihalar portali",
   "projectsLabel": "LOYIHALAR",
   "rootsLabel": "Tizimlar",
@@ -2520,7 +2520,8 @@
       "features": [
         "10 m pikselli tasvirdan 5, 2,5 yoki 1 m qadamli tasvir olish mumkin.",
         "3 m pikselli tasvirlar uchun 0,5 m chiqish qadamli qayta ishlash tayyorlandi.",
-        "Toshkent va Samarqand uchun bir metrli tasvirlardagi tafsilotlarni 0,5 m chiqish qadami bilan tiklaydigan model ishlab chiqildi."
+        "Toshkent va Samarqand uchun bir metrli tasvirlardagi tafsilotlarni 0,5 m chiqish qadami bilan tiklaydigan model ishlab chiqildi.",
+        "Ikki shaharning 128 ta nazorat fragmentida ushbu model natijasi barcha hollarda oddiy kattalashtirishga qaraganda asl suratga yaqinroq chiqdi."
       ],
       "roots": [
         "ai"
@@ -4140,6 +4141,350 @@
           "role": "Backend",
           "photo": "",
           "work": "Ijrochi (Backend va demo)"
+        }
+      ]
+    },
+    {
+      "id": "ai-vessel",
+      "kind": "ai",
+      "title": "Kemalarni aniqlash (Vessel Tracking)",
+      "description": "Vessel Tracking — Fors koʻrfazi, Ummon koʻrfazi va Hurmuz boʻgʻozidagi kemalarni radar (SAR) sunʼiy yoʻldosh suratlari orqali qidirish portali. U tahlilchilarga suratdagi kemalarni AIS signallari bilan solishtirishda va signal uzatmayotgan kemalarni topishda yordam beradi.",
+      "featuresIntro": "Portal ishga tushirildi va buyurtmachiga koʻrsatildi.",
+      "features": [
+        "Kemaning joylashuvi, uzunligi, turi, yoʻnalishi va tezligini aniqlaydigan AI-model ishga qabul qilindi. Oltita suratda u AIS signalini uzatgan kemalarning 84 foizini topdi.",
+        "Portalda kemani nomi, MMSI yoki IMO raqami boʻyicha topish, xaritada koʻrish, jadvalni Excelʼga, kema boʻyicha hisobotni esa PDF formatida yuklab olish mumkin.",
+        "Sunʼiy yoʻldoshning toʻqqiz hafta davomidagi 32 ta oʻtishi asosida Hurmuz boʻgʻozidan oʻtadigan yirik tankerlar oqimi baholandi: haftasiga taxminan 24 tasi chiqadi va 19 tasi kiradi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/vessel-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/vessel-1.jpg",
+          "caption": "Portalda StriX surati: AIS signali bor, signalsiz va signali uzilgan kemalar"
+        },
+        {
+          "image": "shots/ai/vessel-2.jpg",
+          "caption": "Hurmuz boʻgʻozida 32 ta oʻtishda qayd etilgan yirik tankerlar"
+        }
+      ],
+      "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Muhandis-dasturchi",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-oilspill",
+      "kind": "ai",
+      "title": "Neft toʻkilishini aniqlash (Oil Spill Detection)",
+      "description": "Oil Spill Detection — Fors koʻrfazida dengizga toʻkilgan neft dogʻlarini radar sunʼiy yoʻldosh suratlari orqali qidirish loyihasi. U mutaxassislarga neftga oʻxshash dogʻlarni topishda va ularni yaqin atrofdagi kemalar bilan bogʻlashda yordam beradi.",
+      "featuresIntro": "Suratni qayta ishlashning toʻliq sikli ishlab chiqildi: qora dogʻlarni qidirishdan PDF hisobot va GAT fayllarigacha. Modelni tekshirish davom etmoqda, tizim amaliy foydalanishga hali tayyor emas.",
+      "features": [
+        "Tizim ekspertlar neft dogʻlarini belgilab chiqqan 2021–2022-yillardagi 122 ta suratda tekshirildi.",
+        "Neyron tarmoq qoʻshimcha oʻqitildi. 10 ta tekshiruv suratida xato dogʻlar soni bir suratga 74 tadan 13 taga kamaydi. Bunda model toʻkilishlarning 75 foizini, avvalgi algoritm esa 84 foizini topdi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/oilspill-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/oilspill-1.jpg",
+          "caption": "Neft dogʻini aniqlash: radar surati, ekspertlar belgilagan maydon va model natijasi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Parpikhodjaev Javokhirbek Abdumuxtar oʻgʻli",
+          "position": "Muhandis-dasturchi",
+          "role": "AI",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-iac2026",
+      "kind": "ai",
+      "title": "IAC 2026 ilmiy maqolalari",
+      "description": "Turkiyaning Antalya shahrida oʻtkazilgan 77-Xalqaro astronavtika kongressi (IAC 2026) uchun ilmiy maqolalar. Ular xalqaro ilmiy jamoatchilikni kosmik monitoring va sunʼiy intellektni qoʻllash boʻyicha ishlar natijalari bilan tanishtiradi.",
+      "featuresIntro": "Toʻrtta ilmiy maqola tayyorlandi. Ularning barchasi qabul qilindi va kongress materiallari toʻplamida chop etildi.",
+      "features": [
+        "Ogʻzaki maʼruzada Sentinel-2 suratlari va ob-havo maʼlumotlari asosida yaylovlar holatini prognozlash taqdim etildi.",
+        "Uchta interaktiv maʼruzada qishloq xoʻjaligida suv sarfini baholash, sunʼiy yoʻldosh tasvirlarining aniqligini oshirish va qishloq xoʻjaligi kreditlarini amalda ekilgan ekinlar boʻyicha nazorat qilish haqida soʻz yuritildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/iac2026-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/iac2026-1.jpg",
+          "caption": "Yaylov ekotizimlarining iqlimiy monitoringi (B1.8.5)"
+        },
+        {
+          "image": "shots/ai/iac2026-2.jpg",
+          "caption": "Qishloq xoʻjaligida suv sarfini monitoring qilish (B1.IP.5)"
+        },
+        {
+          "image": "shots/ai/iac2026-3.jpg",
+          "caption": "Qishloq xoʻjaligi kreditlarini nazorat qilish (B1.IP.6)"
+        },
+        {
+          "image": "shots/ai/iac2026-4.jpg",
+          "caption": "Sunʼiy yoʻldosh tasvirlarining fazoviy aniqligini oshirish (B1.IP.111)"
+        }
+      ],
+      "people": [
+        {
+          "name": "Axmadjonova Mushtariybegim Aʼzamjonovna",
+          "position": "1-toifali mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy muallif"
+        }
+      ]
+    },
+    {
+      "id": "ai-gsoc2027",
+      "kind": "ai",
+      "title": "GSOC 2027 ilmiy ishlari (Maldiv orollari)",
+      "description": "Maldiv orollarida oʻtkaziladigan GSOC 2027 (Global Space for Oceans Conference) xalqaro konferensiyasi uchun ilmiy ishlar. Ular sunʼiy yoʻldosh maʼlumotlari suv resurslari, okean va qirgʻoqboʻyi hududlarini kuzatishda qanday yordam berishini koʻrsatadi.",
+      "featuresIntro": "11 ta ilmiy ish tezislari tayyorlandi va konferensiyaga topshirildi. Beshta ishda Markaz xodimi asosiy muallif, oltitasida hammuallif.",
+      "features": [
+        "Oltita ish ichki suvlar va quruqlikka bagʻishlangan: suv havzalarini AI yordamida monitoring qilish, suv omborlaridagi suv hajmi, qishloq xoʻjaligida suvdan foydalanish, sel va toshqinlardan erta ogohlantirish hamda Orolqum changi.",
+        "Beshta ish okean va Maldiv orollariga bagʻishlangan: ekstremal toʻlqinlar, dengizdagi anomal issiqlik hodisalari, marjon riflari, orollarning oʻsimlik qoplami va yangi quruqlikning shakllanishi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Axmadjonova Mushtariybegim Aʼzamjonovna",
+          "position": "1-toifali mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy muallif va hammuallif"
+        }
+      ]
+    },
+    {
+      "id": "ai-plasticgh",
+      "kind": "ai",
+      "title": "Plyonkali issiqxonalarni aniqlash (PlanetScope)",
+      "description": "PlanetScope sunʼiy yoʻldosh suratlari asosida plyonkali issiqxonalarni aniqlash loyihasi. Xarita mutaxassislarga qishloq xoʻjaligi yerlarining qayerida plyonka qoplamalari ishlatilayotganini koʻrishda yordam beradi.",
+      "featuresIntro": "Suratda plyonka qoplamalarini avtomatik ajratadigan metodika va ArcGIS uchun dastur ishlab chiqildi.",
+      "features": [
+        "Bekobod, Fargʻona, Sirdaryo va Andijon hududlari boʻyicha 2026-yil bahor va yoz davridagi 25 GB dan ortiq suratlar qayta ishlandi.",
+        "Fargʻona viloyati va boshqa hududlar boʻyicha aniqlangan issiqxonalar xaritalari olindi.",
+        "Baliqchi, Izboskan va Ulugʻnor tumanlari uchun hisoblash toʻrlari va koʻrish uchun qatlamlar tayyorlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Faxriddinov Bexzod Nozimjon oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-flood",
+      "kind": "ai",
+      "title": "Toshqin va sel xavfini baholash (Flood Susceptibility Mapper)",
+      "description": "Hududlarning toshqin va selga moyillik darajasini baholash loyihasi. Xaritalar mutaxassislarga qaysi uchastkalar eng zaif ekanini va himoya choralari birinchi navbatda qayerda kerakligini aniqlashda yordam beradi.",
+      "featuresIntro": "Soʻx, Yakkabogʻ va Zarbdor tumanlari uchun toshqin va selga moyillik xaritalari tuzildi. Zomin suv ayirgʻichi boʻyicha ish boshlandi.",
+      "features": [
+        "Hisob-kitobda suv oqimlarigacha boʻlgan masofa, nishablik, yogʻin miqdori va yer qoplami hisobga olinadi.",
+        "Xaritalar tuzishni avtomatlashtiradigan, Windows uchun Flood Susceptibility Mapper dasturi ishlab chiqildi.",
+        "Soʻx tumanidagi 2026-yil 20-iyun toshqini oʻrganildi va uni modellashtirish uchun maʼlumotlar tayyorlandi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Faxriddinov Bexzod Nozimjon oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-geoarxiv",
+      "kind": "ai",
+      "title": "Geoarxiv DZZ",
+      "description": "“Geoarxiv DZZ” — Markazning suratlari, xaritalari, vektor maʼlumotlari va hujjatlari uchun yagona himoyalangan ombor. Xodimlar kerakli maʼlumotni ichki portaldan topadi va nusxasini ish kompyuterida saqlamasdan oʻz loyihasiga ulaydi.",
+      "featuresIntro": "Ombor konsepsiyasi va portalning interaktiv prototipi ishlab chiqildi. “Geologiya” loyihasi uchun pilot versiya tasdiqlandi, hozir u maʼlumotlar bilan toʻldirilmoqda.",
+      "features": [
+        "Saqlashning yagona tuzilmasi taklif etildi: loyiha, yil, hudud, vazifa va maʼlumot turi.",
+        "Portal prototipida qidiruv, filtrlar hamda maʼlumotlar tavsifi va dastlabki koʻrinishi berilgan kartochka koʻzda tutildi.",
+        "Pilot versiyada maʼlumotlarni ArcGIS Proʻda ochish mumkin, bunda fayllarning oʻzi serverda qoladi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Faxriddinov Bexzod Nozimjon oʻgʻli",
+          "position": "Bosh mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-bim",
+      "kind": "ai",
+      "title": "BIM modellari (3 ta obyekt)",
+      "description": "Binolarning axborot modellarini (BIM) yaratish loyihasi. Modelda obyektning uch oʻlchamli koʻrinishi va texnik maʼlumotlari jamlangan. Mutaxassislar u orqali yoritilganlik, issiqlik izolyatsiyasi, shamollatish va ehtimoliy avariya holatlarini oʻrganadi.",
+      "featuresIntro": "Uchta obyektning modellari tayyorlandi va ular asosida ArcGIS Proʻda hisob-kitoblar oʻtkazildi.",
+      "features": [
+        "“MAXAM-Chirchiq” zavodining sintez sexi uchun ammiak va tutunning havoda tarqalishi hisoblandi hamda zavod hududidagi yogʻin jarayoni modellashtirildi.",
+        "Namangan viloyati Yangiqoʻrgʻon tumanidagi 43-maktab uchun taʼmirdan oldingi holat loyiha bilan solishtirildi, fasadning issiqlik izolyatsiyasi va tabiiy yoritilish oʻrganildi.",
+        "Sirdaryo viloyati Guliston tumanidagi 17-maktab uchun interaktiv 3D model va veb-sahifa yaratildi, isitish, shamollatish va quyosh panellari uchun qulay joylar oʻrganildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Sayfullayev Akmaljon Odiljon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-selflow",
+      "kind": "ai",
+      "title": "Sel oqimlarini modellashtirish (Baxmal va Zomin)",
+      "description": "Yomgʻirdan keyin hosil boʻladigan sel oqimlarini hisoblash loyihasi. Platforma mutaxassislarga suv qayerga oqishini, chuqurligi qancha boʻlishini va suv bosgan maydon qachon eng katta boʻlishini xaritada koʻrishda yordam beradi.",
+      "featuresIntro": "Baxmal va Zomin tumanlaridagi qariyb 5 638 km² hudud uchun yogʻindan hosil boʻladigan suv oqimi hisoblandi. Natijalarni koʻrish uchun veb-platforma tayyorlandi, u sinov rejimida ishlamoqda.",
+      "features": [
+        "Xaritada suv chuqurligi, hajmi va suv bosgan maydon vaqt boʻyicha qanday oʻzgarishini kuzatish mumkin.",
+        "Zominsuvdagi 16,13 km² uchastka uchun 10 daqiqalik qadam bilan toʻrt soatlik ssenariy tayyorlandi.",
+        "Obikulda 16 ta sinov hisobi oʻtkazildi. Ularning natijalari boʻyicha SynxFlow va SFINCS imkoniyatlarini birlashtiruvchi yagona model ishlab chiqilmoqda."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/selflow-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/selflow-1.jpg",
+          "caption": "Sel xavfini modellashtirish platformasi: Baxmal va Zomin, sinov hisobi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Sayfullayev Akmaljon Odiljon oʻgʻli",
+          "position": "Mutaxassis",
+          "role": "GIS",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-uzcansat",
+      "kind": "ai",
+      "title": "UzCanSat sayti",
+      "description": "UzCanSat — nanosunʼiy yoʻldoshlarni uchirish boʻyicha tanlovning rasmiy sayti. U maktab oʻquvchilari va talabalarni tanlov bilan tanishtiradi hamda ishtirokchi va homiylarni jalb qilishga yordam beradi.",
+      "featuresIntro": "Sayt ishlab chiqildi va cansat.cmspace.uz manzilida joylashtirildi.",
+      "features": [
+        "Bitta sahifada tanlov haqidagi maʼlumotlar, video, fotogalereya, 14 ta hamkor logotipi va kontaktlar jamlandi.",
+        "Homiylar uchun uchta paket — PLATINUM, GOLD va BRONZE — har birining imkoniyatlari roʻyxati bilan tavsiflandi.",
+        "“Ariza berish” tugmasi foydalanuvchini toʻgʻridan-toʻgʻri murojaat shakliga olib oʻtadi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "image": "shots/ai/uzcansat-1.jpg",
+      "shots": [
+        {
+          "image": "shots/ai/uzcansat-1.jpg",
+          "caption": "UzCanSat saytining bosh ekrani"
+        },
+        {
+          "image": "shots/ai/uzcansat-2.jpg",
+          "caption": "Tanlov haqidagi boʻlim"
+        },
+        {
+          "image": "shots/ai/uzcansat-3.jpg",
+          "caption": "Homiylik paketlari boʻlimi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Xamdamov Ilhomjon Bahromjon oʻgʻli",
+          "position": "Dasturiy taʼminotni ishlab chiquvchi (frontend)",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-hackathon",
+      "kind": "ai",
+      "title": "UzSpace Hackathon",
+      "description": "UzSpace Hackathon — xakatonni oʻtkazish uchun sayt va platforma. Ishtirokchilar ariza topshiradi, testdan oʻtadi va jamoa tuzadi, tashkilotchilar esa tadbirni yagona tizimda boshqaradi.",
+      "featuresIntro": "Ommaviy sayt va platformaning ishchi boʻlimlari ishlab chiqildi. 5–6-dekabr kunlari oʻtkazilgan xakatonga u orqali 1 000 dan ortiq kishi roʻyxatdan oʻtdi.",
+      "features": [
+        "Saytda dastur, muddatlar, yoʻnalishlar, mentorlar, sovrinlar va hamkorlar haqida maʼlumot olish mumkin.",
+        "Shaxsiy kabinetda ishtirokchi vaqt cheklangan kirish testidan oʻtadi, jamoa tuzadi va materiallarni oladi.",
+        "Tashkilotchilar ishtirokchilar, jamoalar, mentorlar va test savollarini boshqaradi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Asosiy ijrochi"
+        }
+      ]
+    },
+    {
+      "id": "ai-iac2028",
+      "kind": "ai",
+      "title": "IAC 2028 sayti (Samarqand)",
+      "description": "2028-yilda Samarqandda oʻtkaziladigan Xalqaro astronavtika kongressining ommaviy sayti. U boʻlajak ishtirokchilarga kongress haqida bilib olishda va safarga tayyorlanishda yordam beradi.",
+      "featuresIntro": "Kongressning alohida sayti ishlab chiqildi va joylashtirildi.",
+      "features": [
+        "Saytda kongress, Samarqand shahri, oʻtkazilish joyi, viza tartibi va aloqa maʼlumotlari boʻlimlari mavjud.",
+        "Viza boʻlimi uchun interaktiv xarita tayyorlandi, video va fotogalereya qoʻshildi.",
+        "Sayt mobil qurilmalarga moslashtirildi, Uzcosmos saytiga unga toʻgʻridan-toʻgʻri havola qoʻyildi."
+      ],
+      "roots": [
+        "ai"
+      ],
+      "people": [
+        {
+          "name": "Naymanova Xadichabegim Shadiyar qizi",
+          "position": "Bosh mutaxassis",
+          "role": "Frontend",
+          "photo": "",
+          "work": "Asosiy ijrochi"
         }
       ]
     },
